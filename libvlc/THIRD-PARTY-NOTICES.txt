@@ -167,6 +167,108 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: libass/aarch64/asm.S ---
+
+Copyright © 2018, VideoLAN and dav1d authors
+Copyright © 2018, Janne Grunau
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: libass/aarch64/be_blur.S, libass/aarch64/blend_bitmaps.S, libass/aarch64/blur.S, libass/aarch64/rasterizer.S, libass/ass.c, libass/ass_arabic_charmap.c, libass/ass_bitmap.c, libass/ass_bitmap_engine.c, libass/ass_blur.c, libass/ass_cache.c, libass/ass_drawing.c, libass/ass_filesystem.c, libass/ass_font.c, libass/ass_fontconfig.c, libass/ass_fontselect.c, libass/ass_library.c, libass/ass_outline.c, libass/ass_parse.c, libass/ass_rasterizer.c, libass/ass_render.c, libass/ass_render_api.c, libass/ass_shaper.c, libass/ass_string.c, libass/ass_utils.c, libass/c/c_be_blur.c, libass/c/c_blend_bitmaps.c, libass/c/c_blur.c, libass/c/c_rasterizer.c ---
+
+Copyright (C) 2021 rcombs
+This file is part of libass.
+Copyright (C) 2022 libass contributors
+Copyright (C) 2006 Evgeniy Stepanov <eugeni.stepanov@gmail.com>
+Copyright (C) 2026
+Copyright (C) 2011 Grigori Goronzy <greg@chown.ath.cx>
+Copyright (c) 2011-2014, Yu Zhuohuang <yuzhuohuang@qq.com>
+Copyright (C) 2021-2022 libass contributors
+Copyright (C) 2015 Vabishchevich Nikolay <vabnick@gmail.com>
+Copyright (C) 2009 Grigori Goronzy <greg@geekmind.org>
+Copyright (C) 2021 libass contributors
+Copyright (C) 2016 Vabishchevich Nikolay <vabnick@gmail.com>
+Copyright (C) 2014 Vabishchevich Nikolay <vabnick@gmail.com>
+Copyright (C) 2010 Grigori Goronzy <greg@geekmind.org>
+Copyright (C) 2015 Grigori Goronzy <greg@kinoho.net>
+Copyright (C) 2009-2022 libass contributors
+Copyright (C) 2014-2022 libass contributors
+Copyright (C) 2015-2022 libass contributors
+
+Permission to use, copy, modify, and distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+--- file notice: libass/ass_strtod.c ---
+
+Copyright (c) 1988-1993 The Regents of the University of California.
+Copyright (c) 1994 Sun Microsystems, Inc.
+Copyright (c) 2016 Oleg Oshmyan <chortos@inbox.lv>
+
+Permission to use, copy, modify, and distribute this
+software and its documentation for any purpose and without
+fee is hereby granted, provided that the above copyright
+notice appear in all copies.  The University of California
+makes no representations about the suitability of this
+software for any purpose.  It is provided "as is" without
+express or implied warranty.
+
+--- file notice: libass/x86/be_blur.asm, libass/x86/blend_bitmaps.asm, libass/x86/blur.asm, libass/x86/cpuid.asm, libass/x86/rasterizer.asm ---
+
+******************************************************************************
+* be_blur.asm: SSE2 \be blur
+* Copyright (C) 2013 rcombs <rcombs@rcombs.me>
+*
+* This file is part of libass.
+* blend_bitmaps.asm: SSE2 and AVX2 bitmap blending
+* blur.asm: SSE2/AVX2 cascade blur
+* Copyright (C) 2015 Vabishchevich Nikolay <vabnick@gmail.com>
+* cpuid.asm: check for cpu capabilities
+* rasterizer.asm: SSE2/AVX2 tile rasterization
+* Copyright (C) 2014 Vabishchevich Nikolay <vabnick@gmail.com>
+
+* Permission to use, copy, modify, and distribute this software for any
+* purpose with or without fee is hereby granted, provided that the above
+* copyright notice and this permission notice appear in all copies.
+*
+* THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+* WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+* MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+* ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+* WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+* ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+* OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
 ==== libbluray 1.4.1 — GNU LGPL 2.1 or later [libbluray-1.4.1.tar.xz] ====
 
 © the libbluray authors
@@ -315,6 +417,82 @@ Alliance for Open Media Patent License 1.0
       the Alliance for Open Media as a Final Deliverable for which this
       License was issued.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/arm/32/cdef.S, src/arm/32/cdef16.S, src/arm/32/filmgrain.S, src/arm/32/filmgrain16.S, src/arm/32/ipred.S, src/arm/32/ipred16.S, src/arm/32/itx.S, src/arm/32/itx16.S, src/arm/32/loopfilter.S, src/arm/32/loopfilter16.S, src/arm/32/looprestoration.S, src/arm/32/looprestoration16.S, src/arm/32/looprestoration_common.S, src/arm/32/mc.S, src/arm/32/mc16.S, src/arm/32/msac.S, src/arm/32/refmvs.S, src/arm/64/cdef.S, src/arm/64/cdef16.S, src/arm/64/filmgrain.S, src/arm/64/filmgrain16.S, src/arm/64/ipred.S, src/arm/64/ipred16.S, src/arm/64/itx.S, src/arm/64/itx16.S, src/arm/64/loopfilter.S, src/arm/64/loopfilter16.S, src/arm/64/looprestoration.S, src/arm/64/looprestoration16.S, src/arm/64/looprestoration_common.S, src/arm/64/mc.S, src/arm/64/mc16.S, src/arm/64/mc16_sve.S, src/arm/64/mc_dotprod.S, src/arm/64/msac.S, src/arm/64/refmvs.S, src/arm/cpu.c, src/cdef_apply_tmpl.c, src/cdef_tmpl.c, src/cdf.c, src/cpu.c, src/ctx.c, src/data.c, src/decode.c, src/dequant_tables.c, src/fg_apply_tmpl.c, src/filmgrain_tmpl.c, src/getbits.c, src/intra_edge.c, src/ipred_prepare_tmpl.c, src/ipred_tmpl.c, src/itx_1d.c, src/itx_tmpl.c, src/lf_apply_tmpl.c, src/lf_mask.c, src/lib.c, src/log.c, src/loopfilter_tmpl.c, src/looprestoration_tmpl.c, src/lr_apply_tmpl.c, src/mc_tmpl.c, src/mem.c, src/msac.c, src/obu.c, src/pal.c, src/picture.c, src/qm.c, src/recon_tmpl.c, src/ref.c, src/refmvs.c, src/riscv/64/pal.S, src/scan.c, src/tables.c, src/thread_task.c, src/warpmv.c, src/wedge.c, src/x86/cdef16_avx2.asm, src/x86/cdef16_avx512.asm, src/x86/cdef16_sse.asm, src/x86/cdef_avx2.asm, src/x86/cdef_avx512.asm, src/x86/cdef_sse.asm, src/x86/cpu.c, src/x86/cpuid.asm, src/x86/filmgrain16_avx2.asm, src/x86/filmgrain16_avx512.asm, src/x86/filmgrain16_sse.asm, src/x86/filmgrain_avx2.asm, src/x86/filmgrain_avx512.asm, src/x86/filmgrain_sse.asm, src/x86/ipred16_avx2.asm, src/x86/ipred16_avx512.asm, src/x86/ipred16_sse.asm, src/x86/ipred_avx2.asm, src/x86/ipred_avx512.asm, src/x86/ipred_sse.asm, src/x86/itx16_avx2.asm, src/x86/itx16_avx512.asm, src/x86/itx16_sse.asm, src/x86/itx_avx2.asm, src/x86/itx_avx512.asm, src/x86/itx_sse.asm, src/x86/loopfilter16_avx2.asm, src/x86/loopfilter16_avx512.asm, src/x86/loopfilter16_sse.asm, src/x86/loopfilter_avx2.asm, src/x86/loopfilter_avx512.asm, src/x86/loopfilter_sse.asm, src/x86/looprestoration16_avx2.asm, src/x86/looprestoration16_avx512.asm, src/x86/looprestoration16_sse.asm, src/x86/looprestoration_avx2.asm, src/x86/looprestoration_avx512.asm, src/x86/looprestoration_sse.asm, src/x86/mc16_avx2.asm, src/x86/mc16_avx512.asm, src/x86/mc16_sse.asm, src/x86/mc_avx2.asm, src/x86/mc_avx512.asm, src/x86/mc_sse.asm, src/x86/msac.asm, src/x86/refmvs.asm ---
+
+Copyright © 2018, VideoLAN and dav1d authors
+Copyright © 2019, Martin Storsjo
+All rights reserved.
+Copyright © 2020, Martin Storsjo
+Copyright © 2021, VideoLAN and dav1d authors
+Copyright © 2021, Martin Storsjo
+Copyright © 2019, B Krishnan Iyer
+Copyright © 2018, Janne Grunau
+Copyright © 2018, Martin Storsjo
+Copyright © 2019, VideoLAN and dav1d authors
+Copyright © 2024, Arm Limited
+Copyright © 2024, VideoLAN and dav1d authors
+Copyright © 2024, Janne Grunau
+Copyright © 2024, Martin Storsjo
+Copyright © 2018, Two Orioles, LLC
+Copyright © 2018-2021, VideoLAN and dav1d authors
+Copyright © 2024, Two Orioles, LLC
+Copyright © 2018, Niklas Haas
+Copyright © 2018-2023, VideoLAN and dav1d authors
+Copyright © 2018-2023, Two Orioles, LLC
+Copyright © 2018-2019, VideoLAN and dav1d authors
+Copyright © 2018-2019, Two Orioles, LLC
+Copyright © 2020, VideoLAN and dav1d authors
+Copyright © 2020, Two Orioles, LLC
+Copyright © 2023, VideoLAN and dav1d authors
+Copyright © 2023, Two Orioles, LLC
+Copyright © 2024, Bogdan Gligorijevic
+Copyright © 2021, Two Orioles, LLC
+Copyright © 2022, VideoLAN and dav1d authors
+Copyright © 2022, Two Orioles, LLC
+Copyright (c) 2017-2021, The rav1e contributors
+Copyright (c) 2021, Nathan Egge
+Copyright © 2019, VideoLabs
+Copyright © 2021-2022, VideoLAN and dav1d authors
+Copyright © 2021-2022, Two Orioles, LLC
+Copyright © 2019-2022, VideoLAN and dav1d authors
+Copyright © 2019-2022, Two Orioles, LLC
+Copyright © 2019-2021, VideoLAN and dav1d authors
+Copyright © 2019, Two Orioles, LLC
+Copyright © 2022-2024, VideoLAN and dav1d authors
+Copyright © 2022-2024, Two Orioles, LLC
+Copyright © 2021, Matthias Dressel
+Copyright © 2022-2023, VideoLAN and dav1d authors
+Copyright © 2022-2023, Two Orioles, LLC
+Copyright © 2017-2021, The rav1e contributors
+Copyright © 2020, Nathan Egge
+Copyright © 2020-2023, VideoLAN and dav1d authors
+Copyright © 2020-2023, Two Orioles, LLC
+Copyright © 2018, VideoLabs
+Copyright © 2018-2021, Two Orioles, LLC
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
 ==== libdvbpsi 1.3.3 — GNU LGPL 2.1 or later [libdvbpsi-1.3.3.tar.bz2] ====
 
 © the libdvbpsi authors
@@ -457,6 +635,659 @@ The Fraunhofer FDK AAC and OpenSSL libraries are under licenses which are
 incompatible with the GPLv2 and v3. To the best of our knowledge, they are
 compatible with the LGPL.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: libavcodec/aacsbr_fixed.c ---
+
+Copyright (c) 2013
+MIPS Technologies, Inc., California.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. Neither the name of the MIPS Technologies, Inc., nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE MIPS TECHNOLOGIES, INC. ``AS IS'' AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE MIPS TECHNOLOGIES, INC. BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.
+
+AAC Spectral Band Replication decoding functions (fixed-point)
+Copyright (c) 2008-2009 Robert Swain ( rob opendot cl )
+Copyright (c) 2009-2010 Alex Converse <alex.converse@gmail.com>
+
+This file is part of FFmpeg.
+
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+--- file notice: libavcodec/aarch64/fdctdsp_neon.S, libavutil/adler32.c ---
+
+Armv8 Neon optimizations for libjpeg-turbo
+Copyright (C) 2009-2011, Nokia Corporation and/or its subsidiary(-ies).
+All Rights Reserved.
+Author:  Siarhei Siamashka <siarhei.siamashka@nokia.com>
+Copyright (C) 2013-2014, Linaro Limited.  All Rights Reserved.
+Author:  Ragesh Radhakrishnan <ragesh.r@linaro.org>
+Copyright (C) 2014-2016, 2020, D. R. Commander.  All Rights Reserved.
+Copyright (C) 2015-2016, 2018, Matthieu Darbois.  All Rights Reserved.
+Copyright (C) 2016, Siarhei Siamashka.  All Rights Reserved.
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+Compute the Adler-32 checksum of a data stream.
+This is a modified version based on adler32.c from the zlib library.
+Copyright (C) 1995 Mark Adler
+
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
+--- file notice: libavcodec/ac3dec_fixed.c ---
+
+Copyright (c) 2012
+MIPS Technologies, Inc., California.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. Neither the name of the MIPS Technologies, Inc., nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE MIPS TECHNOLOGIES, INC. ``AS IS'' AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE MIPS TECHNOLOGIES, INC. BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.
+
+Author:  Stanislav Ocovaj (socovaj@mips.com)
+
+AC3 fixed-point decoder for MIPS platforms
+
+This file is part of FFmpeg.
+
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+--- file notice: libavcodec/arm/jrevdct_arm.S ---
+
+C-like prototype :
+void j_rev_dct_arm(DCTBLOCK data)
+With DCTBLOCK being a pointer to an array of 64 'signed shorts'
+Copyright (c) 2001 Lionel Ulmer (lionel.ulmer@free.fr / bbrox@bbrox.org)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL THE
+   COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+   IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--- file notice: libavcodec/arm/vp8dsp_armv6.S, libavcodec/ilbcdec.c ---
+
+VP8 ARMv6 optimisations
+Copyright (c) 2010 Google Inc.
+Copyright (c) 2010 Rob Clark <rob@ti.com>
+Copyright (c) 2011 Mans Rullgard <mans@mansr.com>
+This file is part of FFmpeg.
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+This code was partially ported from libvpx, which uses this license:
+Copyright (c) 2013, The WebRTC project authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+
+  * Neither the name of Google nor the names of its contributors may
+    be used to endorse or promote products derived from this software
+    without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: libavcodec/cinepakenc.c, libavcodec/nellymoser.c, libavcodec/nellymoserdec.c, libavcodec/texturedsp.c, libavcodec/x86/vc1dsp_init.c, libavcodec/x86/vc1dsp_mmx.c, libavformat/oggparseogm.c, libavformat/oggparsespeex.c, libavformat/oggparsetheora.c, libavformat/oggparsevorbis.c, libavutil/avsscanf.c ---
+
+Cinepak encoder (c) 2011 Tomas Härdin
+http://titan.codemill.se/~tomhar/cinepakenc.patch
+Fixes and improvements, vintage decoders compatibility
+(c) 2013, 2014 Rl, Aetey Global Technologies AB
+Common code between Nellymoser encoder and decoder
+Copyright (c) 2007 a840bda5870ba11f19698ff6eb9581dfb0f95fa5,
+539459aeb7d425140b62a3ec7dbf6dc8e408a306, and
+520e17cd55896441042b14df2566a6eb610ed444
+Copyright (c) 2007 Loic Minier <lool at dooz.org>
+Benjamin Larsson
+NellyMoser audio decoder
+Texture block decompression
+Copyright (C) 2009 Benjamin Dobell, Glass Echidna
+Copyright (C) 2012 Matthäus G. "Anteru" Chajdas (http://anteru.net)
+Copyright (C) 2015 Vittorio Giovara <vittorio.giovara@gmail.com>
+VC-1 and WMV3 - DSP functions MMX-optimized
+Copyright (c) 2007 Christophe GISQUET <christophe.gisquet@free.fr>
+Copyright (C) 2005  Michael Ahlberg, Måns Rullgård
+Copyright (C) 2008  Reimar Döffinger
+Copyright (C) 2005  Matthieu CASTET, Alex Beregszaszi
+Copyright (c) 2005-2014 Rich Felker, et al.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+--- file notice: libavcodec/faandct.c, libavcodec/zerocodec.c ---
+
+Floating point AAN DCT
+this implementation is based upon the IJG integer AAN DCT (see jfdctfst.c)
+Copyright (c) 2003 Michael Niedermayer <michaelni@gmx.at>
+Copyright (c) 2003 Roman Shaposhnik
+ZeroCodec Decoder
+Copyright (c) 2012, Derek Buitenhuis
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+--- file notice: libavcodec/interplayacm.c ---
+
+Interplay ACM decoder
+Copyright (c) 2004-2008 Marko Kreen
+Copyright (c) 2008 Adam Gashlin
+Copyright (c) 2015 Paul B Mahol
+
+Permission to use, copy, modify, and distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+--- file notice: libavcodec/j2kenc.c ---
+
+JPEG2000 image encoder
+Copyright (c) 2007 Kamil Nowosad
+This file is part of FFmpeg.
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+**********************************************************************************************************************
+This source code incorporates work covered by the following copyright and
+permission notice:
+Copyright (c) 2002-2007, Communications and Remote Sensing Laboratory, Universite catholique de Louvain (UCL), Belgium
+Copyright (c) 2002-2007, Professor Benoit Macq
+Copyright (c) 2001-2003, David Janssens
+Copyright (c) 2002-2003, Yannick Verschueren
+Copyright (c) 2003-2007, Francois-Olivier Devaux and Antonin Descampe
+Copyright (c) 2005, Herve Drolon, FreeImage Team
+Copyright (c) 2007, Callum Lerwick <seg@haxxed.com>
+Copyright (c) 2020, Gautam Ramakrishnan <gautamramk@gmail.com>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS `AS IS'
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: libavcodec/jfdctfst.c ---
+
+This file is part of the Independent JPEG Group's software.
+The authors make NO WARRANTY or representation, either express or implied,
+with respect to this software, its quality, accuracy, merchantability, or
+fitness for a particular purpose.  This software is provided "AS IS", and
+you, its user, assume the entire risk as to its quality and accuracy.
+
+This software is copyright (C) 1994-1996, Thomas G. Lane.
+All Rights Reserved except as specified below.
+
+Permission is hereby granted to use, copy, modify, and distribute this
+software (or portions thereof) for any purpose, without fee, subject to
+these conditions:
+(1) If any part of the source code for this software is distributed, then
+this README file must be included, with this copyright and no-warranty
+notice unaltered; and any additions, deletions, or changes to the original
+files must be clearly indicated in accompanying documentation.
+(2) If only executable code is distributed, then the accompanying
+documentation must state that "this software is based in part on the work
+of the Independent JPEG Group".
+(3) Permission for use of this software is granted only if the user accepts
+full responsibility for any undesirable consequences; the authors accept
+NO LIABILITY for damages of any kind.
+
+These conditions apply to any software derived from or based on the IJG
+code, not just to the unmodified library.  If you use our work, you ought
+to acknowledge us.
+
+Permission is NOT granted for the use of any IJG author's name or company
+name in advertising or publicity relating to this software or products
+derived from it.  This software may be referred to only as "the Independent
+JPEG Group's software".
+
+We specifically permit and encourage the use of this software as the basis
+of commercial products, provided that all warranty or liability claims are
+assumed by the product vendor.
+
+This file contains a fast, not so accurate integer implementation of the
+forward DCT (Discrete Cosine Transform).
+
+A 2-D DCT can be done by 1-D DCT on each row followed by 1-D DCT
+on each column.  Direct algorithms are also available, but they are
+much more complex and seem not to be any faster when reduced to code.
+
+This implementation is based on Arai, Agui, and Nakajima's algorithm for
+scaled DCT.  Their original paper (Trans. IEICE E-71(11):1095) is in
+Japanese, but the algorithm is described in the Pennebaker & Mitchell
+JPEG textbook (see REFERENCES section in file README).  The following code
+is based directly on figure 4-8 in P&M.
+While an 8-point DCT cannot be done in less than 11 multiplies, it is
+possible to arrange the computation so that many of the multiplies are
+simple scalings of the final outputs.  These multiplies can then be
+folded into the multiplications or divisions by the JPEG quantization
+table entries.  The AA&N method leaves only 5 multiplies and 29 adds
+to be done in the DCT itself.
+The primary disadvantage of this method is that with fixed-point math,
+accuracy is lost due to imprecise representation of the scaled
+quantization values.  The smaller the quantization table entry, the less
+precise the scaled value, so this implementation does worse with high-
+quality-setting files than with low-quality ones.
+
+--- file notice: libavcodec/jrevdct.c ---
+
+This file is part of the Independent JPEG Group's software.
+The authors make NO WARRANTY or representation, either express or implied,
+with respect to this software, its quality, accuracy, merchantability, or
+fitness for a particular purpose.  This software is provided "AS IS", and
+you, its user, assume the entire risk as to its quality and accuracy.
+
+This software is copyright (C) 1991, 1992, Thomas G. Lane.
+All Rights Reserved except as specified below.
+
+Permission is hereby granted to use, copy, modify, and distribute this
+software (or portions thereof) for any purpose, without fee, subject to
+these conditions:
+(1) If any part of the source code for this software is distributed, then
+this README file must be included, with this copyright and no-warranty
+notice unaltered; and any additions, deletions, or changes to the original
+files must be clearly indicated in accompanying documentation.
+(2) If only executable code is distributed, then the accompanying
+documentation must state that "this software is based in part on the work
+of the Independent JPEG Group".
+(3) Permission for use of this software is granted only if the user accepts
+full responsibility for any undesirable consequences; the authors accept
+NO LIABILITY for damages of any kind.
+
+These conditions apply to any software derived from or based on the IJG
+code, not just to the unmodified library.  If you use our work, you ought
+to acknowledge us.
+
+Permission is NOT granted for the use of any IJG author's name or company
+name in advertising or publicity relating to this software or products
+derived from it.  This software may be referred to only as "the Independent
+JPEG Group's software".
+
+We specifically permit and encourage the use of this software as the basis
+of commercial products, provided that all warranty or liability claims are
+assumed by the product vendor.
+
+This file contains the basic inverse-DCT transformation subroutine.
+
+This implementation is based on an algorithm described in
+  C. Loeffler, A. Ligtenberg and G. Moschytz, "Practical Fast 1-D DCT
+  Algorithms with 11 Multiplications", Proc. Int'l. Conf. on Acoustics,
+  Speech, and Signal Processing 1989 (ICASSP '89), pp. 988-991.
+The primary algorithm described there uses 11 multiplies and 29 adds.
+We use their alternate method with 12 multiplies and 32 adds.
+The advantage of this method is that no data path contains more than one
+multiplication; this allows a very simple and accurate implementation in
+scaled fixed-point arithmetic, with a minimal number of shifts.
+
+I've made lots of modifications to attempt to take advantage of the
+sparse nature of the DCT matrices we're getting.  Although the logic
+is cumbersome, it's straightforward and the resulting code is much
+faster.
+
+A better way to do this would be to pass in the DCT block as a sparse
+matrix, perhaps with the difference cases encoded.
+
+--- file notice: libavcodec/ra144dec.c ---
+
+Real Audio 1.0 (14.4K)
+Copyright (c) 2008 Vitor Sessak
+Copyright (c) 2003 Nick Kurshev
+
+Based on public domain decoder at http://www.honeypot.net/audio
+
+This file is part of FFmpeg.
+
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+--- file notice: libavcodec/speexdec.c ---
+
+Copyright 2002-2008  Xiph.org Foundation
+Copyright 2002-2008  Jean-Marc Valin
+Copyright 2005-2007  Analog Devices Inc.
+Copyright 2005-2008  Commonwealth Scientific and Industrial Research Organisation (CSIRO)
+Copyright 1993, 2002, 2006 David Rowe
+Copyright 2003       EpicGames
+Copyright 1992-1994  Jutta Degener, Carsten Bormann
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+- Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+- Neither the name of the Xiph.org Foundation nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+This file is part of FFmpeg.
+
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+--- file notice: libavcodec/texturedspenc.c ---
+
+Texture block compression
+Copyright (C) 2015 Vittorio Giovara <vittorio.giovara@gmail.com>
+
+Based on public domain code by Fabian Giesen, Sean Barrett and Yann Collet.
+
+This file is part of FFmpeg
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+
+--- file notice: libavformat/aadec.c ---
+
+Audible AA demuxer
+Copyright (c) 2015 Vesselin Bontchev
+Header parsing is borrowed from https://github.com/jteeuwen/audible project.
+Copyright (c) 2001-2014, Jim Teeuwen
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: libavutil/fixed_dsp.c ---
+
+Copyright (c) 2012
+MIPS Technologies, Inc., California.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. Neither the name of the MIPS Technologies, Inc., nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE MIPS TECHNOLOGIES, INC. ``AS IS'' AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE MIPS TECHNOLOGIES, INC. BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.
+
+Author:  Nedeljko Babic (nedeljko.babic imgtec com)
+
+This file is part of FFmpeg.
+
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
+--- file notice: libavutil/sha.c ---
+
+Copyright (C) 2007 Michael Niedermayer <michaelni@gmx.at>
+Copyright (C) 2009 Konstantin Shishkov
+
+based on public domain SHA-1 code by Steve Reid <steve@edmweb.com>
+and on BSD-licensed SHA-2 code by Aaron D. Gifford
+
+This file is part of FFmpeg.
+
+FFmpeg is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+
+FFmpeg is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with FFmpeg; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+
 ==== libFLAC 1.4.2 — BSD 3-Clause License (Xiph) [flac-1.4.2.tar.xz] ====
 
 © 2000-2009 Josh Coalson, © 2011-2022 Xiph.Org Foundation
@@ -544,6 +1375,31 @@ is provided "as is" without express or implied warranty.
 THE AUTHOR(S) DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,
 INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS, IN NO
 EVENT SHALL THE AUTHOR(S) BE LIABLE FOR ANY SPECIAL, INDIRECT OR
+CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE,
+DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/fcmatrix.c ---
+
+fontconfig/src/fcmatrix.c
+Copyright © 2000 Tuomas J. Lukka
+
+Permission to use, copy, modify, distribute, and sell this software and its
+documentation for any purpose is hereby granted without fee, provided that
+the above copyright notice appear in all copies and that both that
+copyright notice and this permission notice appear in supporting
+documentation, and that the name of Tuomas Lukka not be used in
+advertising or publicity pertaining to distribution of the software without
+specific, written prior permission.  Tuomas Lukka makes no
+representations about the suitability of this software for any purpose.  It
+is provided "as is" without express or implied warranty.
+
+TUOMAS LUKKA DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,
+INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS, IN NO
+EVENT SHALL TUOMAS LUKKA BE LIABLE FOR ANY SPECIAL, INDIRECT OR
 CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE,
 DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
@@ -879,6 +1735,382 @@ with any binary distributions derived from the GNU C Library.
  SUCH DAMAGES PRIOR TO SUCH AN OCCURRENCE.
 #+end_quote
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: cipher/keccak-amd64-avx512.S ---
+
+keccak-amd64-avx512.S  -  x86-64 AVX512 implementation of Keccak
+Copyright (C) 2022 Jussi Kivilinna <jussi.kivilinna@iki.fi>
+This file is part of Libgcrypt.
+Libgcrypt is free software; you can redistribute it and/or modify
+it under the terms of the GNU Lesser General Public License as
+published by the Free Software Foundation; either version 2.1 of
+the License, or (at your option) any later version.
+Libgcrypt is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Lesser General Public License for more details.
+You should have received a copy of the GNU Lesser General Public
+License along with this program; if not, see <http://www.gnu.org/licenses/>.
+---
+Core function `KeccakF1600_ce` based on ARMv8-CE KeccakF1600 implementation
+by Andy Polyakov from CRYPTOGAMS distribution `arm/keccak1600-armv8.pl`.
+`KeccakF1600_ce` was ported to x86-64 AVX512 and converted to use GCC
+preprocessed assembly and fitted with new absorb function optimized for
+x86-64. SHA3-256 performance on Intel tigerlake, 5.72 cpB.
+Original copyright license follows:
+Copyright (c) 2006, CRYPTOGAMS by <appro@openssl.org>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+
+       * Redistributions of source code must retain copyright notices,
+         this list of conditions and the following disclaimer.
+
+       * Redistributions in binary form must reproduce the above
+         copyright notice, this list of conditions and the following
+         disclaimer in the documentation and/or other materials
+         provided with the distribution.
+
+       * Neither the name of the CRYPTOGAMS nor the names of its
+         copyright holder and contributors may be used to endorse or
+         promote products derived from this software without specific
+         prior written permission.
+
+ ALTERNATIVELY, provided that this notice is retained in full, this
+ product may be distributed under the terms of the GNU General Public
+ License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+ those given above.
+
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: cipher/sha256-avx-amd64.S, cipher/sha256-ssse3-amd64.S ---
+
+Copyright (c) 2012, Intel Corporation
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the
+  distribution.
+
+* Neither the name of the Intel Corporation nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+
+THIS SOFTWARE IS PROVIDED BY INTEL CORPORATION "AS IS" AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL INTEL CORPORATION OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+This code is described in an Intel White-Paper:
+"Fast SHA-256 Implementations on Intel Architecture Processors"
+
+To find it, surf to http://www.intel.com/p/en_US/embedded
+and search for that title.
+The paper is expected to be released roughly at the end of April, 2012
+
+
+This code schedules 1 blocks at a time, with 4 lanes per block
+
+--- file notice: cipher/sha256-avx2-bmi2-amd64.S ---
+
+Copyright (c) 2012, Intel Corporation
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the
+  distribution.
+
+* Neither the name of the Intel Corporation nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+
+THIS SOFTWARE IS PROVIDED BY INTEL CORPORATION "AS IS" AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL INTEL CORPORATION OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+
+
+This code is described in an Intel White-Paper:
+"Fast SHA-256 Implementations on Intel Architecture Processors"
+
+To find it, surf to http://www.intel.com/p/en_US/embedded
+and search for that title.
+The paper is expected to be released roughly at the end of April, 2012
+
+
+This code schedules 2 blocks at a time, with 4 lanes per block
+
+--- file notice: cipher/sha512-avx2-bmi2-amd64.S ---
+
+Copyright (c) 2012, Intel Corporation
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the
+  distribution.
+
+* Neither the name of the Intel Corporation nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+
+THIS SOFTWARE IS PROVIDED BY INTEL CORPORATION "AS IS" AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL INTEL CORPORATION OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+This code schedules 1 blocks at a time, with 4 lanes per block
+
+--- file notice: random/random-drbg.c ---
+
+random-drbg.c - Deterministic Random Bits Generator
+Copyright 2014 Stephan Mueller <smueller@chronox.de>
+DRBG: Deterministic Random Bits Generator
+Based on NIST Recommended DRBG from NIST SP800-90A with the following
+properties:
+* CTR DRBG with DF with AES-128, AES-192, AES-256 cores
+* Hash DRBG with DF with SHA-1, SHA-256, SHA-384, SHA-512 cores
+* HMAC DRBG with DF with SHA-1, SHA-256, SHA-384, SHA-512 cores
+* with and without prediction resistance
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, and the entire permission notice in its entirety,
+   including the disclaimer of warranties.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. The name of the author may not be used to endorse or promote
+   products derived from this software without specific prior
+   written permission.
+
+ALTERNATIVELY, this product may be distributed under the terms of
+LGPLv2+, in which case the provisions of the LGPL are
+required INSTEAD OF the above restrictions.  (This clause is
+necessary due to a potential bad interaction between the LGPL and
+the restrictions contained in a BSD-style copyright.)
+
+THIS SOFTWARE IS PROVIDED ``AS IS'' AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, ALL OF
+WHICH ARE HEREBY DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT
+OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR
+BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
+USE OF THIS SOFTWARE, EVEN IF NOT ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+
+gcry_control GCRYCTL_DRBG_REINIT
+================================
+This control request re-initializes the DRBG completely, i.e. the entire
+state of the DRBG is zeroized (with two exceptions listed in
+GCRYCTL_DRBG_SET_ENTROPY).
+
+The control request takes the following values which influences how
+the DRBG is re-initialized:
+
+ - const char *flagstr
+
+     This variable specifies the DRBG type to be used for the next
+initialization.  If set to NULL, the previous DRBG type is
+used for the initialization.  If not NULL a space separated
+list of tokens with associated flag values is expected which
+are ORed to form the mandatory flags of the requested DRBG
+strength and cipher type.  Optionally, the prediction
+resistance flag can be ORed into the flags variable.
+
+     | String token | Flag value             |
+     |--------------+------------------------|
+     | aes          | DRBG_CTRAES            |
+     | serpent      | DRBG_CTRSERPENT        |
+     | twofish      | DRBG_CTRTWOFISH        |
+     | sha1         | DRBG_HASHSHA1          |
+     | sha256       | DRBG_HASHSHA256        |
+     | sha512       | DRBG_HASHSHA512        |
+     | hmac         | DRBG_HMAC              |
+     | sym128       | DRBG_SYM128            |
+     | sym192       | DRBG_SYM192            |
+     | sym256       | DRBG_SYM256            |
+     | pr           | DRBG_PREDICTION_RESIST |
+
+   For example:
+
+	- CTR-DRBG with AES-128 without prediction resistance:
+	    "aes sym128"
+	- HMAC-DRBG with SHA-512 with prediction resistance:
+	    "hmac sha512 pr"
+
+ - gcry_buffer_t *pers
+
+     NULL terminated array with personalization strings to be used
+for initialization.
+
+ - int npers
+
+    Size of PERS.
+
+ - void *guard
+
+     A value of NULL must be passed for this.
+
+The variable of flags is independent from the pers/perslen variables. If
+flags is set to 0 and perslen is set to 0, the current DRBG type is
+completely reset without using a personalization string.
+
+DRBG Usage
+==========
+The SP 800-90A DRBG allows the user to specify a personalization string
+for initialization as well as an additional information string for each
+random number request.  The following code fragments show how a caller
+uses the API to use the full functionality of the DRBG.
+
+Usage without any additional data
+---------------------------------
+gcry_randomize(outbuf, OUTLEN, GCRY_STRONG_RANDOM);
+
+
+Usage with personalization string during initialization
+-------------------------------------------------------
+drbg_string_t pers;
+char personalization[11] = "some-string";
+
+drbg_string_fill(&pers, personalization, strlen(personalization));
+// The reset completely re-initializes the DRBG with the provided
+// personalization string without changing the DRBG type
+ret = gcry_control(GCRYCTL_DRBG_REINIT, 0, &pers);
+gcry_randomize(outbuf, OUTLEN, GCRY_STRONG_RANDOM);
+
+
+Usage with additional information string during random number request
+---------------------------------------------------------------------
+drbg_string_t addtl;
+char addtl_string[11] = "some-string";
+
+drbg_string_fill(&addtl, addtl_string, strlen(addtl_string));
+// The following call is a wrapper to gcry_randomize() and returns
+// the same error codes.
+gcry_randomize_drbg(outbuf, OUTLEN, GCRY_STRONG_RANDOM, &addtl);
+
+
+Usage with personalization and additional information strings
+-------------------------------------------------------------
+Just mix both scenarios above.
+
+
+Switch the DRBG type to some other type
+---------------------------------------
+// Switch to CTR DRBG AES-128 without prediction resistance
+ret = gcry_control(GCRYCTL_DRBG_REINIT, DRBG_NOPR_CTRAES128, NULL);
+gcry_randomize(outbuf, OUTLEN, GCRY_STRONG_RANDOM);
+
+--- file notice: random/rndjent.c ---
+
+rndjent.c  - Driver for the jitterentropy module.
+Copyright (C) 2017 g10 Code GmbH
+Copyright (C) 2017 Bundesamt für Sicherheit in der Informationstechnik
+Copyright (C) 2013 Stephan Mueller <smueller@chronox.de>
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, and the entire permission notice in its entirety,
+   including the disclaimer of warranties.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. The name of the author may not be used to endorse or promote
+   products derived from this software without specific prior
+   written permission.
+
+ALTERNATIVELY, this product may be distributed under the terms of
+the GNU General Public License, in which case the provisions of the GPL are
+required INSTEAD OF the above restrictions.  (This clause is
+necessary due to a potential bad interaction between the GPL and
+the restrictions contained in a BSD-style copyright.)
+
+THIS SOFTWARE IS PROVIDED ``AS IS'' AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, ALL OF
+WHICH ARE HEREBY DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT
+OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR
+BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
+USE OF THIS SOFTWARE, EVEN IF NOT ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
 ==== Game_Music_Emu 0.6.5 — GNU LGPL 2.1 or later [game-music-emu-0.6.5.tar.gz] ====
 
 © Shay Green and the libgme authors
@@ -890,6 +2122,332 @@ with any binary distributions derived from the GNU C Library.
 ==== GnuTLS 3.8.13 — GNU LGPL 2.1 or later [gnutls-3.8.13.tar.xz] ====
 
 © Free Software Foundation, Inc. and others
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: lib/accelerated/aarch64/elf/aes-aarch64.s ---
+
+Copyright (c) 2011-2016, Andy Polyakov <appro@openssl.org>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain copyright notices,
+     this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials
+     provided with the distribution.
+
+    * Neither the name of the Andy Polyakov nor the names of its
+     copyright holder and contributors may be used to endorse or
+     promote products derived from this software without specific
+     prior written permission.
+
+ALTERNATIVELY, provided that this notice is retained in full, this
+product may be distributed under the terms of the GNU General Public
+License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+those given above.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+*** This file is auto-generated ***
+
+0 "lib/accelerated/aarch64/elf/aes-aarch64.s.tmp.S"
+1 "/home/zfridric/upstream/gnutls//"
+0 "<built-in>"
+0 "<command-line>"
+1 "lib/accelerated/aarch64/elf/aes-aarch64.s.tmp.S"
+1 "lib/accelerated/aarch64/aarch64-common.h" 1
+2 "lib/accelerated/aarch64/elf/aes-aarch64.s.tmp.S" 2
+
+--- file notice: lib/accelerated/aarch64/elf/ghash-aarch64.s ---
+
+Copyright (c) 2011-2016, Andy Polyakov <appro@openssl.org>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain copyright notices,
+     this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials
+     provided with the distribution.
+
+    * Neither the name of the Andy Polyakov nor the names of its
+     copyright holder and contributors may be used to endorse or
+     promote products derived from this software without specific
+     prior written permission.
+
+ALTERNATIVELY, provided that this notice is retained in full, this
+product may be distributed under the terms of the GNU General Public
+License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+those given above.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+*** This file is auto-generated ***
+
+0 "lib/accelerated/aarch64/elf/ghash-aarch64.s.tmp.S"
+1 "/home/zfridric/upstream/gnutls//"
+0 "<built-in>"
+0 "<command-line>"
+1 "lib/accelerated/aarch64/elf/ghash-aarch64.s.tmp.S"
+1 "lib/accelerated/aarch64/aarch64-common.h" 1
+2 "lib/accelerated/aarch64/elf/ghash-aarch64.s.tmp.S" 2
+
+--- file notice: lib/accelerated/aarch64/elf/sha1-armv8.s ---
+
+Copyright (c) 2011-2016, Andy Polyakov <appro@openssl.org>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain copyright notices,
+     this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials
+     provided with the distribution.
+
+    * Neither the name of the Andy Polyakov nor the names of its
+     copyright holder and contributors may be used to endorse or
+     promote products derived from this software without specific
+     prior written permission.
+
+ALTERNATIVELY, provided that this notice is retained in full, this
+product may be distributed under the terms of the GNU General Public
+License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+those given above.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+*** This file is auto-generated ***
+
+0 "lib/accelerated/aarch64/elf/sha1-armv8.s.tmp.S"
+1 "/home/zfridric/upstream/gnutls//"
+0 "<built-in>"
+0 "<command-line>"
+1 "lib/accelerated/aarch64/elf/sha1-armv8.s.tmp.S"
+1 "lib/accelerated/aarch64/aarch64-common.h" 1
+2 "lib/accelerated/aarch64/elf/sha1-armv8.s.tmp.S" 2
+
+--- file notice: lib/accelerated/aarch64/elf/sha256-armv8.s ---
+
+Copyright (c) 2011-2016, Andy Polyakov <appro@openssl.org>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain copyright notices,
+     this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials
+     provided with the distribution.
+
+    * Neither the name of the Andy Polyakov nor the names of its
+     copyright holder and contributors may be used to endorse or
+     promote products derived from this software without specific
+     prior written permission.
+
+ALTERNATIVELY, provided that this notice is retained in full, this
+product may be distributed under the terms of the GNU General Public
+License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+those given above.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+*** This file is auto-generated ***
+
+0 "lib/accelerated/aarch64/elf/sha256-armv8.s.tmp.S"
+1 "/home/zfridric/upstream/gnutls//"
+0 "<built-in>"
+0 "<command-line>"
+1 "lib/accelerated/aarch64/elf/sha256-armv8.s.tmp.S"
+58 "lib/accelerated/aarch64/elf/sha256-armv8.s.tmp.S"
+1 "lib/accelerated/aarch64/aarch64-common.h" 1
+59 "lib/accelerated/aarch64/elf/sha256-armv8.s.tmp.S" 2
+
+--- file notice: lib/accelerated/aarch64/elf/sha512-armv8.s ---
+
+Copyright (c) 2011-2016, Andy Polyakov <appro@openssl.org>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain copyright notices,
+     this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials
+     provided with the distribution.
+
+    * Neither the name of the Andy Polyakov nor the names of its
+     copyright holder and contributors may be used to endorse or
+     promote products derived from this software without specific
+     prior written permission.
+
+ALTERNATIVELY, provided that this notice is retained in full, this
+product may be distributed under the terms of the GNU General Public
+License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+those given above.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+*** This file is auto-generated ***
+
+0 "lib/accelerated/aarch64/elf/sha512-armv8.s.tmp.S"
+1 "/home/zfridric/upstream/gnutls//"
+0 "<built-in>"
+0 "<command-line>"
+1 "lib/accelerated/aarch64/elf/sha512-armv8.s.tmp.S"
+58 "lib/accelerated/aarch64/elf/sha512-armv8.s.tmp.S"
+1 "lib/accelerated/aarch64/aarch64-common.h" 1
+59 "lib/accelerated/aarch64/elf/sha512-armv8.s.tmp.S" 2
+
+--- file notice: lib/accelerated/x86/elf/aesni-gcm-x86_64.s, lib/accelerated/x86/elf/aesni-x86_64.s, lib/accelerated/x86/elf/e_padlock-x86_64.s, lib/accelerated/x86/elf/ghash-x86_64.s, lib/accelerated/x86/elf/sha1-ssse3-x86_64.s, lib/accelerated/x86/elf/sha256-ssse3-x86_64.s, lib/accelerated/x86/elf/sha512-ssse3-x86_64.s ---
+
+Copyright (c) 2011-2016, Andy Polyakov <appro@openssl.org>
+All rights reserved.
+Copyright (c) 2011-2013, Andy Polyakov <appro@openssl.org>
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain copyright notices,
+     this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+     copyright notice, this list of conditions and the following
+     disclaimer in the documentation and/or other materials
+     provided with the distribution.
+
+    * Neither the name of the Andy Polyakov nor the names of its
+     copyright holder and contributors may be used to endorse or
+     promote products derived from this software without specific
+     prior written permission.
+
+ALTERNATIVELY, provided that this notice is retained in full, this
+product may be distributed under the terms of the GNU General Public
+License (GPL), in which case the provisions of the GPL apply INSTEAD OF
+those given above.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+*** This file is auto-generated
+
+--- file notice: lib/nettle/gost/cmac-kuznyechik.c, lib/nettle/gost/cmac-magma.c, lib/nettle/gost/gost-wrap.c, lib/nettle/gost/gost28147.c, lib/nettle/gost/magma.c ---
+
+cmac-kuznyechik.c - GOST R 34.12-2015 (Kuznyechik) cipher implementation
+Copyright: 2017 Dmitry Eremin-Solenikov <dbaryshkov@gmail.com>
+cmac-magma.c - GOST R 34.12-2015 (Magma) cipher implementation
+GOST 28147-89 (Magma) implementation
+Copyright: 2015, 2016 Dmitry Eremin-Solenikov <dbaryshkov@gmail.com>
+Copyright: 2009-2012 Aleksey Kravchenko <rhash.admin@gmail.com>
+gost28147.c - GOST 28147-89 (Magma) cipher implementation
+based on Russian standard GOST 28147-89
+For English description, check RFC 5830.
+S-Boxes are expanded from the tables defined in RFC4357:
+https://tools.ietf.org/html/rfc4357
+Copyright: 2015-2015 Dmitry Eremin-Solenikov <dbaryshkov@gmail.com>
+magma.c - GOST R 34.12-2015 (Magma) cipher implementation
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ==== libgpg-error 1.61 — GNU LGPL 2.1 or later [libgpg-error-1.61.tar.bz2] ====
 
@@ -985,6 +2543,112 @@ BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
 FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
 ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
 PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/hb-draw.cc, src/hb-number.cc, src/hb-ot-meta.cc, src/hb-ot-metrics.cc, src/hb-ot-shaper-syllabic.cc, src/hb-outline.cc, src/hb-paint-bounded.cc, src/hb-paint-extents.cc, src/hb-paint.cc, src/hb-style.cc, src/hb-subset-cff2-to-cff1.cc, src/hb-subset-instancer-iup.cc, src/hb-subset-instancer-solver.cc, src/hb-subset-serialize.cc, util/hb-vector.cc ---
+
+Copyright © 2019-2020  Ebrahim Byagowi
+This is part of HarfBuzz, a text shaping library.
+Copyright © 2019  Ebrahim Byagowi
+Copyright © 2018-2019  Ebrahim Byagowi
+Copyright © 2021  Behdad Esfahbod.
+Copyright © 2023  Behdad Esfahbod
+Copyright © 1999  David Turner
+Copyright © 2005  Werner Lemberg
+Copyright © 2013-2015  Alexei Podtelezhnikov
+Copyright © 2022 Behdad Esfahbod
+Copyright © 2022 Matthias Clasen
+Copyright © 2026 Behdad Esfahbod
+Copyright © 2024  Google, Inc.
+Copyright © 2022  Google, Inc.
+Copyright © 2026  Google, Inc.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+
+--- file notice: src/hb-ot-cff1-table.cc, src/hb-ot-cff2-table.cc, src/hb-subset-cff-common.cc, src/hb-subset-cff1.cc, src/hb-subset-cff2.cc ---
+
+Copyright © 2018 Adobe Inc.
+This is part of HarfBuzz, a text shaping library.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+
+Adobe Author(s): Michiharu Ariza
+
+--- file notice: src/hb-ot-shaper-use.cc ---
+
+Copyright © 2015  Mozilla Foundation.
+Copyright © 2015  Google, Inc.
+This is part of HarfBuzz, a text shaping library.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+
+Mozilla Author(s): Jonathan Kew
+Google Author(s): Behdad Esfahbod
+
+--- file notice: src/hb-ucd.cc ---
+
+Copyright (C) 2012 Grigori Goronzy <greg@kinoho.net>
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ==== GNU libiconv (library) 1.17 — GNU LGPL 2.1 or later [libiconv-1.17.tar.gz] ====
 
@@ -1144,13 +2808,273 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
 THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: libarchive/archive_acl.c, libarchive/archive_check_magic.c, libarchive/archive_cmdline.c, libarchive/archive_cryptor.c, libarchive/archive_digest.c, libarchive/archive_entry.c, libarchive/archive_entry_copy_stat.c, libarchive/archive_entry_link_resolver.c, libarchive/archive_entry_sparse.c, libarchive/archive_entry_stat.c, libarchive/archive_entry_strmode.c, libarchive/archive_entry_xattr.c, libarchive/archive_hmac.c, libarchive/archive_match.c, libarchive/archive_options.c, libarchive/archive_random.c, libarchive/archive_read.c, libarchive/archive_read_add_passphrase.c, libarchive/archive_read_append_filter.c, libarchive/archive_read_data_into_fd.c, libarchive/archive_read_disk_entry_from_file.c, libarchive/archive_read_disk_set_standard_lookup.c, libarchive/archive_read_extract.c, libarchive/archive_read_extract2.c, libarchive/archive_read_open_fd.c, libarchive/archive_read_open_file.c, libarchive/archive_read_open_filename.c, libarchive/archive_read_open_memory.c, libarchive/archive_read_set_format.c, libarchive/archive_read_set_options.c, libarchive/archive_read_support_filter_all.c, libarchive/archive_read_support_filter_by_code.c, libarchive/archive_read_support_filter_bzip2.c, libarchive/archive_read_support_filter_compress.c, libarchive/archive_read_support_filter_grzip.c, libarchive/archive_read_support_filter_gzip.c, libarchive/archive_read_support_filter_lrzip.c, libarchive/archive_read_support_filter_lz4.c, libarchive/archive_read_support_filter_lzop.c, libarchive/archive_read_support_filter_none.c, libarchive/archive_read_support_filter_program.c, libarchive/archive_read_support_filter_rpm.c, libarchive/archive_read_support_filter_uu.c, libarchive/archive_read_support_filter_xz.c, libarchive/archive_read_support_filter_zstd.c, libarchive/archive_read_support_format_7zip.c, libarchive/archive_read_support_format_all.c, libarchive/archive_read_support_format_by_code.c, libarchive/archive_read_support_format_cab.c, libarchive/archive_read_support_format_cpio.c, libarchive/archive_read_support_format_empty.c, libarchive/archive_read_support_format_iso9660.c, libarchive/archive_read_support_format_lha.c, libarchive/archive_read_support_format_mtree.c, libarchive/archive_read_support_format_rar.c, libarchive/archive_read_support_format_rar5.c, libarchive/archive_read_support_format_raw.c, libarchive/archive_read_support_format_tar.c, libarchive/archive_read_support_format_warc.c, libarchive/archive_read_support_format_xar.c, libarchive/archive_read_support_format_zip.c, libarchive/archive_string.c, libarchive/archive_string_sprintf.c, libarchive/archive_time.c, libarchive/archive_util.c, libarchive/archive_version_details.c, libarchive/archive_virtual.c, libarchive/archive_write.c, libarchive/archive_write_add_filter.c, libarchive/archive_write_add_filter_b64encode.c, libarchive/archive_write_add_filter_by_name.c, libarchive/archive_write_add_filter_bzip2.c, libarchive/archive_write_add_filter_compress.c, libarchive/archive_write_add_filter_grzip.c, libarchive/archive_write_add_filter_gzip.c, libarchive/archive_write_add_filter_lrzip.c, libarchive/archive_write_add_filter_lz4.c, libarchive/archive_write_add_filter_lzop.c, libarchive/archive_write_add_filter_none.c, libarchive/archive_write_add_filter_program.c, libarchive/archive_write_add_filter_uuencode.c, libarchive/archive_write_add_filter_xz.c, libarchive/archive_write_add_filter_zstd.c, libarchive/archive_write_disk_set_standard_lookup.c, libarchive/archive_write_open_fd.c, libarchive/archive_write_open_file.c, libarchive/archive_write_open_filename.c, libarchive/archive_write_open_memory.c, libarchive/archive_write_set_format.c, libarchive/archive_write_set_format_7zip.c, libarchive/archive_write_set_format_by_name.c, libarchive/archive_write_set_format_cpio_binary.c, libarchive/archive_write_set_format_cpio_newc.c, libarchive/archive_write_set_format_cpio_odc.c, libarchive/archive_write_set_format_filter_by_ext.c, libarchive/archive_write_set_format_gnutar.c, libarchive/archive_write_set_format_iso9660.c, libarchive/archive_write_set_format_mtree.c, libarchive/archive_write_set_format_pax.c, libarchive/archive_write_set_format_raw.c, libarchive/archive_write_set_format_shar.c, libarchive/archive_write_set_format_ustar.c, libarchive/archive_write_set_format_v7tar.c, libarchive/archive_write_set_format_warc.c, libarchive/archive_write_set_format_xar.c, libarchive/archive_write_set_format_zip.c, libarchive/archive_write_set_options.c, libarchive/archive_write_set_passphrase.c, libarchive/filter_fork_posix.c ---
+
+-
+Copyright (c) 2003-2010 Tim Kientzle
+Copyright (c) 2016 Martin Matuska
+All rights reserved.
+Copyright (c) 2012 Michihiro NAKAJIMA
+Copyright (c) 2014 Michihiro NAKAJIMA
+Copyright (c) 2003-2007 Tim Kientzle
+Copyright (c) 2011 Andres Mejia
+Copyright (c) 2011 Michihiro NAKAJIMA
+Copyright (c) 2010-2011 Michihiro NAKAJIMA
+Copyright (c) 2011 Tim Kientzle
+Copyright (c) 2003-2011 Tim Kientzle
+Copyright (c) 2003-2012 Tim Kientzle
+Copyright (c) 2003-2009 Tim Kientzle
+Copyright (c) 2010-2012 Michihiro NAKAJIMA
+Copyright (c) 2020 Martin Matuska
+Copyright (c) 2007 Joerg Sonnenberger
+Copyright (c) 2009 Michihiro NAKAJIMA
+Copyright (c) 2009-2011 Michihiro NAKAJIMA
+Copyright (c) 2003-2008 Tim Kientzle and Miklos Vajna
+Copyright (c) 2009-2011 Sean Purcell
+Copyright (c) 2009 Andreas Henriksson <andreas@fatal.se>
+Copyright (c) 2009-2012 Michihiro NAKAJIMA
+Copyright (c) 2008-2014 Michihiro NAKAJIMA
+Copyright (c) 2008 Joerg Sonnenberger
+Copyright (c) 2011-2012 Michihiro NAKAJIMA
+Copyright (c) 2018 Grzegorz Antoniak (http://antoniak.org)
+Copyright (c) 2003-2023 Tim Kientzle
+Copyright (c) 2014 Sebastian Freundt
+Copyright (c) 2004-2013 Tim Kientzle
+Copyright (c) 2011-2012,2014 Michihiro NAKAJIMA
+Copyright (c) 2013 Konrad Kleine
+Copyright © 2025 ARJANEN Loïc Jean David
+Copyright (c) 2009-2012,2014 Michihiro NAKAJIMA
+Copyright (c) 2012 Ondrej Holy
+Copyright (c) 2017 Sean Purcell
+Copyright (c) 2023-2024 Klara, Inc.
+Copyright (c) 2006 Rudolf Marek SYSGO s.r.o.
+Copyright (c) 2015 Okhotnikov Kirill
+Copyright (c) 2010 Nokia Corporation and/or its subsidiary(-ies).
+Author: Jonas Gastal <jgastal@profusion.mobi>
+Copyright (c) 2013 Marek Kubica
+Author: Sebastian Freundt  <devel@fresse.org>
+Copyright (c) 2008 Anselm Strauss
+Copyright (c) 2009 Joerg Sonnenberger
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR(S) ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR(S) BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: libarchive/archive_pathmatch.c, libarchive/archive_read_disk_posix.c, libarchive/archive_read_support_format_ar.c, libarchive/archive_write_disk_posix.c, libarchive/archive_write_set_format_ar.c ---
+
+-
+Copyright (c) 2003-2007 Tim Kientzle
+All rights reserved.
+Copyright (c) 2003-2009 Tim Kientzle
+Copyright (c) 2010-2012 Michihiro NAKAJIMA
+Copyright (c) 2007 Kai Wang
+Copyright (c) 2007 Tim Kientzle
+Copyright (c) 2003-2010 Tim Kientzle
+Copyright (c) 2012 Michihiro NAKAJIMA
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer
+   in this position and unchanged.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR(S) ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR(S) BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: libarchive/archive_rb.c ---
+
+-
+Copyright (c) 2001 The NetBSD Foundation, Inc.
+All rights reserved.
+This code is derived from software contributed to The NetBSD Foundation
+by Matt Thomas <matt@3am-software.com>.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE NETBSD FOUNDATION, INC. AND CONTRIBUTORS
+``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION OR CONTRIBUTORS
+BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+Based on: NetBSD: rb.c,v 1.6 2010/04/30 13:58:09 joerg Exp
+
+--- file notice: libarchive/xxhash.c ---
+
+xxHash - Fast Hash algorithm
+Copyright (C) 2012-2014, Yann Collet.
+BSD 2-Clause License (http://www.opensource.org/licenses/bsd-license.php)
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+You can contact the author at :
+- xxHash source repository : http://code.google.com/p/xxhash
+
 ==== libdsm 0.4.3 — GNU LGPL 2.1 or later [libdsm-0.4.3.tar.xz] ====
 
 © VideoLabs and the libdsm authors
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: contrib/mdx/md4.c, contrib/mdx/md5.c ---
+
+This is an OpenSSL-compatible implementation of the RSA Data Security, Inc.
+MD4 Message-Digest Algorithm (RFC 1320).
+Homepage:
+http://openwall.info/wiki/people/solar/software/public-domain-source-code/md4
+Author:
+Alexander Peslyak, better known as Solar Designer <solar at openwall.com>
+This software was written by Alexander Peslyak in 2001.  No copyright is
+MD5 Message-Digest Algorithm (RFC 1321).
+http://openwall.info/wiki/people/solar/software/public-domain-source-code/md5
+
+claimed, and the software is hereby placed in the public domain.
+In case this attempt to disclaim copyright and place the software in the
+public domain is deemed null and void, then the software is
+Copyright (c) 2001 Alexander Peslyak and it is hereby released to the
+general public under the following terms:
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted.
+
+There's ABSOLUTELY NO WARRANTY, express or implied.
+
+(This is a heavily cut-down "BSD license".)
+
+This differs from Colin Plumb's older public domain implementation in that
+no exactly 32-bit integer data type is required (any 32-bit or wider
+unsigned integer data type will do), there's no compile-time endianness
+configuration, and the function prototypes match OpenSSL's.  No code from
+Colin Plumb's implementation has been reused; this comment merely compares
+the properties of the two independent implementations.
+
+The primary goals of this implementation are portability and ease of use.
+It is meant to be fast, but not as fast as possible.  Some known
+optimizations are not included to reduce source code size and avoid
+compile-time configuration.
+
+--- file notice: contrib/rc4/rc4.c ---
+
+rc4.c
+Copyright (c) 1996-2000 Whistle Communications, Inc.
+All rights reserved.
+
+Subject to the following obligations and disclaimer of warranty, use and
+redistribution of this software, in source or object code forms, with or
+without modifications are expressly permitted by Whistle Communications;
+provided, however, that:
+1. Any and all reproductions of the source or object code must include the
+   copyright notice above and the following disclaimer of warranties; and
+2. No rights are granted, in any manner or form, to use Whistle
+   Communications, Inc. trademarks, including the mark "WHISTLE
+   COMMUNICATIONS" on advertising, endorsements, or otherwise except as
+   such appears in the above copyright notice or in the software.
+
+THIS SOFTWARE IS BEING PROVIDED BY WHISTLE COMMUNICATIONS "AS IS", AND
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, WHISTLE COMMUNICATIONS MAKES NO
+REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, REGARDING THIS SOFTWARE,
+INCLUDING WITHOUT LIMITATION, ANY AND ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+WHISTLE COMMUNICATIONS DOES NOT WARRANT, GUARANTEE, OR MAKE ANY
+REPRESENTATIONS REGARDING THE USE OF, OR THE RESULTS OF THE USE OF THIS
+SOFTWARE IN TERMS OF ITS CORRECTNESS, ACCURACY, RELIABILITY OR OTHERWISE.
+IN NO EVENT SHALL WHISTLE COMMUNICATIONS BE LIABLE FOR ANY DAMAGES
+RESULTING FROM OR ARISING OUT OF ANY USE OF THIS SOFTWARE, INCLUDING
+WITHOUT LIMITATION, ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+PUNITIVE, OR CONSEQUENTIAL DAMAGES, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES, LOSS OF USE, DATA OR PROFITS, HOWEVER CAUSED AND UNDER ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF WHISTLE COMMUNICATIONS IS ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGE.
+
+$FreeBSD: src/sys/crypto/rc4/rc4.c,v 1.2.2.1 2000/04/18 04:48:31 archie Exp $
+
 ==== libplacebo 0.2.1 — GNU LGPL 2.1 or later [libplacebo-0.2.1.tar.gz] ====
 
 © Niklas Haas and the libplacebo authors
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/ta/ta.c, src/ta/ta_utils.c, src/ta/talloc.c ---
+
+Copyright (C) 2017 the mpv developers
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ==== librist 0.2.20 — BSD 2-Clause License [librist-v0.2.20.tar.gz] ====
 
@@ -1181,6 +3105,145 @@ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
 ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: compat/android/ifaddrs.c ---
+
+Copyright (c) 2013, Kenneth MacKay
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: contrib/contrib_cJSON/cjson/cJSON.c ---
+
+Copyright (c) 2009-2017 Dave Gamble and cJSON contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+  THE SOFTWARE.
+
+--- file notice: contrib/linux-crypto.c, contrib/pthread-shim.c, contrib/stdio-shim.c, contrib/time-shim.c, src/crypto/crypto.c, src/crypto/psk.c, src/flow.c, src/libevsocket.c, src/logging.c, src/mpegts.c, src/proto/eap.c, src/rist-common.c, src/rist-thread.c, src/rist.c, src/rist_pacer.c, src/rist_ref.c, src/stats.c, src/transport.c, src/tun_cidr.c, src/tun_linux.c, src/udp.c, src/udpsocket.c ---
+
+Copyright © 2014-2019, Stephan Mueller <smueller@chronox.de>
+Copyright © 2020 in2ip B.V.
+Linux Crypto API, based on libkcapi, relicensed to BSD-2 with author's permission
+Author: Stephan Mueller <smueller@chronox.de>
+Modified for librist by: Gijs Peskens <gijs@in2ip.nl>
+Modified for librist by: Sergio Ammirata <sergio@ammirata.net>
+librist. Copyright © 2019 SipRadius LLC. All right reserved.
+Author: Kuldeep Singh Dhaka <kuldeep@madresistor.com>
+Author: Sergio Ammirata, Ph.D. <sergio@ammirata.net>
+Author: Antonio Cardce <anto.cardace@gmail.com>
+Author: Marvin Scholz <epirat07 at gmail dot com>
+librist. Copyright © 2020 SipRadius LLC. All right reserved.
+Author: Gijs Peskens <gijs@in2ip.nl>
+librist. Copyright © 2019-2020 SipRadius LLC. All right reserved.
+Author: Daniele Lacamera <root@danielinux.net>
+Author: Sergio Ammirata <sergio@ammirata.net>
+Author: Antonio Cardace <anto.cardace@gmail.com>
+Copyright © 2021, VideoLAN and librist authors
+All rights reserved.
+Author: Gijs Peskens <gijs@in2inip.nl>
+librist. Copyright © 2026 SipRadius LLC. All right reserved.
+librist. Copyright © 2024 SipRadius LLC. All right reserved.
+
+SPDX-License-Identifier: BSD-2-Clause
+
+--- file notice: contrib/lz4/lz4.c ---
+
+LZ4 - Fast LZ compression algorithm
+Copyright (C) 2011-2023, Yann Collet.
+BSD 2-Clause License (http://www.opensource.org/licenses/bsd-license.php)
+
+Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are
+   met:
+
+Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above
+   copyright notice, this list of conditions and the following disclaimer
+   in the documentation and/or other materials provided with the
+   distribution.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+   "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+   LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+   A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+   OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+   SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+   LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+   OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+   You can contact the author at :
+    - LZ4 homepage : http://www.lz4.org
+    - LZ4 source repository : https://github.com/lz4/lz4
+
+--- file notice: src/adv.c ---
+
+Copyright © 2019-2020 SipRadius LLC
+Copyright © 2024-2026 SipRadius LLC
+All rights reserved.
+
+SPDX-License-Identifier: BSD-2-Clause
+
+VSF TR-06-3:2024 — RIST Advanced Profile packet parser and builder.
+
+--- file notice: src/adv_ctrl.c ---
+
+Copyright © 2024-2026 SipRadius LLC
+All rights reserved.
+
+SPDX-License-Identifier: BSD-2-Clause
+
+VSF TR-06-3:2024 — RIST Advanced Profile control message
+serialization and deserialization.
+
+--- file notice: src/crypto/eap_v4_crypto.c ---
+
+librist. Copyright © 2026 SipRadius LLC. All right reserved.
+Author: Sergio Ammirata, Ph.D. <sergio@ammirata.net>
+
+SPDX-License-Identifier: BSD-2-Clause
+
+EAP SHA256-SRP6a Version 4 authenticated passphrase channel primitives.
+Self-contained: depends only on the crypto backend (mbedTLS or Nettle) so it
+can be unit-tested without the rest of librist.
 
 ==== GNU Libtasn1 4.21.0 — GNU LGPL 2.1 or later [libtasn1-4.21.0.tar.gz] ====
 
@@ -1217,6 +3280,41 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: dict.c ---
+
+dict.c: dictionary of reusable strings, just used to avoid allocation
+and freeing operations.
+Copyright (C) 2003-2012 Daniel Veillard.
+
+Permission to use, copy, modify, and distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THIS SOFTWARE IS PROVIDED ``AS IS'' AND WITHOUT ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE AUTHORS AND
+CONTRIBUTORS ACCEPT NO RESPONSIBILITY IN ANY CONCEIVABLE MANNER.
+
+Author: Daniel Veillard
+
+--- file notice: list.c ---
+
+list.c: lists handling implementation
+Copyright (C) 2000 Gary Pennington and Daniel Veillard.
+
+Permission to use, copy, modify, and distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THIS SOFTWARE IS PROVIDED ``AS IS'' AND WITHOUT ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE AUTHORS AND
+CONTRIBUTORS ACCEPT NO RESPONSIBILITY IN ANY CONCEIVABLE MANNER.
+
+Author: Gary Pennington
+
 ==== LIVE555 Streaming Media 2026.06.24 — GNU LGPL 3.0 or later [live.2026.06.24.tar.gz] ====
 
 © Live Networks, Inc.
@@ -1228,6 +3326,28 @@ THE SOFTWARE.
 ==== libmicrodns 0.2.0 — GNU LGPL 2.1 or later [microdns-0.2.0.tar.xz] ====
 
 © VideoLabs and the libmicrodns authors
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: compat/compat.c, compat/inet.c, compat/poll.c ---
+
+Copyright © 2014-2015 VideoLabs SAS
+Author: Jonathan Calmels <jbjcalmels@gmail.com>
+Copyright © 2007-2012 Rémi Denis-Courmont
+Author: Rémi Denis-Courmont
+Jonathan Calmels <jbjcalmels@gmail.com>
+
+Permission to use, copy, modify, and distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ==== libmodplug 0.8.9.0 — Public Domain [libmodplug-0.8.9.0.tar.gz] ====
 
@@ -1278,9 +3398,77 @@ STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
 IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/hrtf/kdtree.c, src/resampler/speex_resampler.c ---
+
+This file is part of ``kdtree'', a library for working with kd-trees.
+Copyright (C) 2007-2011 John Tsiombikas <nuclear@member.fsf.org>
+Copyright (C) 2007-2008 Jean-Marc Valin
+Copyright (C) 2008      Thorvald Natvig
+File: resample.c
+Arbitrary resampling code
+
+Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+
+ 1. Redistributions of source code must retain the above copyright notice, this
+ list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright notice,
+ this list of conditions and the following disclaimer in the documentation
+ and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+ derived from this software without specific prior written permission.
+
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED
+ WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+ MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO
+ EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT
+ OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+ CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING
+ IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
+ OF SUCH DAMAGE.
+
 ==== Nettle 3.10.2 — GNU LGPL 3.0 or later (dual LGPLv3+ / GPLv2+, used under the LGPL 3.0 or later) [nettle-3.10.2.tar.gz] ====
 
 © Niels Möller and others
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: gost28147.c, gosthash94.c ---
+
+gost28147.c - GOST 28147-89 cipher implementation
+based on Russian standard GOST 28147-89
+For English description, check RFC 5830.
+S-Boxes are expanded from the tables defined in RFC4357:
+https://tools.ietf.org/html/rfc4357
+Copyright: 2019 Dmitry Eremin-Solenikov <dbaryshkov@gmail.com>
+Copyright: 2009-2012 Aleksey Kravchenko <rhash.admin@gmail.com>
+gosthash94.c - an implementation of GOST Hash Function
+based on the Russian Standard GOST R 34.11-94.
+English description in RFC 5831.
+See also RFC 4357.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ==== libnfs 6.0.2 — GNU LGPL 2.1 or later (protocol files BSD 2-Clause) [libnfs-6.0.2.tar.gz] ====
 
@@ -1328,6 +3516,37 @@ License, or (at your option) any later version.
 To avoid any confusion, every source file contains a licence boilerplate.
 
 --- LICENCE-BSD.txt ---
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+The views and conclusions contained in the software and documentation are those
+of the authors and should not be interpreted as representing official policies,
+either expressed or implied, of the FreeBSD Project.
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: mount/libnfs-raw-mount.c, nfs/libnfs-raw-nfs.c, nlm/libnfs-raw-nlm.c, nsm/libnfs-raw-nsm.c, rquota/libnfs-raw-rquota.c ---
+
+Copyright (c) 2014, Ronnie Sahlberg
+All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -1434,6 +3653,121 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  * POSSIBILITY OF SUCH DAMAGE.
  */
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/lib/openjp2/bio.c, src/lib/openjp2/cio.c, src/lib/openjp2/dwt.c, src/lib/openjp2/event.c, src/lib/openjp2/function_list.c, src/lib/openjp2/invert.c, src/lib/openjp2/j2k.c, src/lib/openjp2/mct.c, src/lib/openjp2/mqc.c, src/lib/openjp2/opj_clock.c, src/lib/openjp2/opj_malloc.c, src/lib/openjp2/pi.c, src/lib/openjp2/sparse_array.c, src/lib/openjp2/t1.c, src/lib/openjp2/t2.c, src/lib/openjp2/tcd.c, src/lib/openjp2/tgt.c, src/lib/openjp2/thread.c ---
+
+The copyright in this software is being made available under the 2-clauses
+BSD License, included below. This software may be subject to other third
+party and contributor rights, including patent rights, and no such rights
+are granted under this license.
+Copyright (c) 2002-2014, Universite catholique de Louvain (UCL), Belgium
+Copyright (c) 2002-2014, Professor Benoit Macq
+Copyright (c) 2001-2003, David Janssens
+Copyright (c) 2002-2003, Yannick Verschueren
+Copyright (c) 2003-2007, Francois-Olivier Devaux
+Copyright (c) 2003-2014, Antonin Descampe
+Copyright (c) 2005, Herve Drolon, FreeImage Team
+All rights reserved.
+Copyright (c) 2008, 2011-2012, Centre National d'Etudes Spatiales (CNES), FR
+Copyright (c) 2012, CS Systemes d'Information, France
+Copyright (c) 2007, Jonathan Ballard <dzonatas@dzonux.net>
+Copyright (c) 2007, Callum Lerwick <seg@haxxed.com>
+Copyright (c) 2017, IntoPIX SA <support@intopix.com>
+Copyright (c) 2008, Jerome Fimes, Communications & Systemes <jerome.fimes@c-s.fr>
+Copyright (c) 2006-2007, Parvatha Elangovan
+Copyright (c) 2010-2011, Kaori Hagihara
+Copyright (c) 2011-2012, Centre National d'Etudes Spatiales (CNES), France
+Copyright (c) 2015, Mathieu Malaterre <mathieu.malaterre@gmail.com>
+Copyright (c) 2015, Matthieu Darbois
+Copyright (c) 2017, IntoPix SA <contact@intopix.com>
+Copyright (c) 2012, Carl Hetherington
+Copyright (c) 2016, Even Rouault
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS `AS IS'
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: src/lib/openjp2/ht_dec.c ---
+
+***************************************************************************/
+
+This software is released under the 2-Clause BSD license, included
+below.
+
+Copyright (c) 2021, Aous Naman
+Copyright (c) 2021, Kakadu Software Pty Ltd, Australia
+Copyright (c) 2021, The University of New South Wales, Australia
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+***************************************************************************/
+This file is part of the OpenJpeg software implementation.
+File: ht_dec.c
+Author: Aous Naman
+Date: 01 September 2021
+
+--- file notice: thirdparty/libtiff/tif_getimage.c ---
+
+Copyright (c) 1991-1997 Sam Leffler
+Copyright (c) 1991-1997 Silicon Graphics, Inc.
+
+Permission to use, copy, modify, distribute, and sell this software and
+its documentation for any purpose is hereby granted without fee, provided
+that (i) the above copyright notices and this permission notice appear in
+all copies of the software and related documentation, and (ii) the names of
+Sam Leffler and Silicon Graphics may not be used in any advertising or
+publicity relating to the software without the specific, prior written
+permission of Sam Leffler and Silicon Graphics.
+
+THE SOFTWARE IS PROVIDED "AS-IS" AND WITHOUT WARRANTY OF ANY KIND,
+EXPRESS, IMPLIED OR OTHERWISE, INCLUDING WITHOUT LIMITATION, ANY
+WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+IN NO EVENT SHALL SAM LEFFLER OR SILICON GRAPHICS BE LIABLE FOR
+ANY SPECIAL, INCIDENTAL, INDIRECT OR CONSEQUENTIAL DAMAGES OF ANY KIND,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
+LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
+OF THIS SOFTWARE.
+
 ==== Opus 1.6.1 — BSD 3-Clause License [opus-1.6.1.tar.gz] ====
 
 © 2001-2023 Xiph.Org, Skype Limited, Octasic, Jean-Marc Valin, Timothy B. Terriberry, CSIRO and others
@@ -1484,6 +3818,100 @@ https://datatracker.ietf.org/ipr/1914/
 
 Broadcom Corporation:
 https://datatracker.ietf.org/ipr/1526/
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: celt/arm/pitch_neon_intr.c, silk/A2NLSF.c, silk/CNG.c, silk/HP_variable_cutoff.c, silk/LPC_analysis_filter.c, silk/LPC_fit.c, silk/LPC_inv_pred_gain.c, silk/LP_variable_cutoff.c, silk/NLSF2A.c, silk/NLSF_VQ.c, silk/NLSF_VQ_weights_laroia.c, silk/NLSF_decode.c, silk/NLSF_del_dec_quant.c, silk/NLSF_encode.c, silk/NLSF_stabilize.c, silk/NLSF_unpack.c, silk/NSQ.c, silk/NSQ_del_dec.c, silk/PLC.c, silk/VAD.c, silk/VQ_WMat_EC.c, silk/ana_filt_bank_1.c, silk/arm/LPC_inv_pred_gain_neon_intr.c, silk/arm/NSQ_del_dec_neon_intr.c, silk/arm/NSQ_neon.c, silk/arm/arm_silk_map.c, silk/arm/biquad_alt_neon_intr.c, silk/biquad_alt.c, silk/bwexpander.c, silk/bwexpander_32.c, silk/check_control_input.c, silk/code_signs.c, silk/control_SNR.c, silk/control_audio_bandwidth.c, silk/control_codec.c, silk/debug.c, silk/dec_API.c, silk/decode_core.c, silk/decode_frame.c, silk/decode_indices.c, silk/decode_parameters.c, silk/decode_pitch.c, silk/decode_pulses.c, silk/decoder_set_fs.c, silk/enc_API.c, silk/encode_indices.c, silk/encode_pulses.c, silk/float/LPC_analysis_filter_FLP.c, silk/float/LPC_inv_pred_gain_FLP.c, silk/float/LTP_analysis_filter_FLP.c, silk/float/LTP_scale_ctrl_FLP.c, silk/float/apply_sine_window_FLP.c, silk/float/autocorrelation_FLP.c, silk/float/burg_modified_FLP.c, silk/float/bwexpander_FLP.c, silk/float/corrMatrix_FLP.c, silk/float/encode_frame_FLP.c, silk/float/energy_FLP.c, silk/float/find_LPC_FLP.c, silk/float/find_LTP_FLP.c, silk/float/find_pitch_lags_FLP.c, silk/float/find_pred_coefs_FLP.c, silk/float/inner_product_FLP.c, silk/float/k2a_FLP.c, silk/float/noise_shape_analysis_FLP.c, silk/float/pitch_analysis_core_FLP.c, silk/float/process_gains_FLP.c, silk/float/regularize_correlations_FLP.c, silk/float/residual_energy_FLP.c, silk/float/scale_copy_vector_FLP.c, silk/float/scale_vector_FLP.c, silk/float/schur_FLP.c, silk/float/sort_FLP.c, silk/float/warped_autocorrelation_FLP.c, silk/float/wrappers_FLP.c, silk/float/x86/inner_product_FLP_avx2.c, silk/gain_quant.c, silk/init_decoder.c, silk/init_encoder.c, silk/inner_prod_aligned.c, silk/interpolate.c, silk/lin2log.c, silk/log2lin.c, silk/pitch_est_tables.c, silk/process_NLSFs.c, silk/quant_LTP_gains.c, silk/resampler.c, silk/resampler_down2.c, silk/resampler_down2_3.c, silk/resampler_private_AR2.c, silk/resampler_private_IIR_FIR.c, silk/resampler_private_down_FIR.c, silk/resampler_private_up2_HQ.c, silk/resampler_rom.c, silk/shell_coder.c, silk/sigm_Q15.c, silk/sort.c, silk/stereo_LR_to_MS.c, silk/stereo_MS_to_LR.c, silk/stereo_decode_pred.c, silk/stereo_encode_pred.c, silk/stereo_find_predictor.c, silk/stereo_quant_pred.c, silk/sum_sqr_shift.c, silk/table_LSF_cos.c, silk/tables_LTP.c, silk/tables_NLSF_CB_NB_MB.c, silk/tables_NLSF_CB_WB.c, silk/tables_gain.c, silk/tables_other.c, silk/tables_pitch_lag.c, silk/tables_pulses_per_block.c, silk/x86/NSQ_del_dec_avx2.c ---
+
+Copyright (c) 2017 Google Inc.
+Copyright (c) 2006-2011, Skype Limited. All rights reserved.
+Copyright (c) 2013, Koen Vos. All rights reserved.
+Copyright (C) 2014 Vidyo
+2023 Amazon
+Copyright (c) 2021 Google Inc.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+- Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+- Neither the name of Internet Society, IETF or IETF Trust, nor the
+names of specific contributors, may be used to endorse or promote
+products derived from this software without specific prior written
+permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: celt/kiss_fft.c ---
+
+Copyright (c) 2003-2004, Mark Borgerding
+Lots of modifications by Jean-Marc Valin
+Copyright (c) 2005-2007, Xiph.Org Foundation
+Copyright (c) 2008,      Xiph.Org Foundation, CSIRO
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+
+Redistributions of source code must retain the above copyright notice,
+       this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above copyright notice,
+       this list of conditions and the following disclaimer in the
+       documentation and/or other materials provided with the distribution.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+  AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+  ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+  LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+  CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+  SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+  INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+  CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+  ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+  POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: celt/x86/celt_lpc_sse4_1.c, celt/x86/pitch_sse.c, celt/x86/pitch_sse2.c, celt/x86/pitch_sse4_1.c, celt/x86/x86_celt_map.c, celt/x86/x86cpu.c, silk/x86/NSQ_del_dec_sse4_1.c, silk/x86/NSQ_sse4_1.c, silk/x86/VAD_sse4_1.c, silk/x86/VQ_WMat_EC_sse4_1.c, silk/x86/x86_silk_map.c ---
+
+Copyright (c) 2014, Cisco Systems, INC
+Written by XiangMingZhu WeiZhou MinPeng YanWang
+Copyright (c) 2014-2020, Cisco Systems, INC
+Written by XiangMingZhu WeiZhou MinPeng YanWang FrancisQuiers
+
+Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions
+   are met:
+
+   - Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+   - Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+   ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+   LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+   A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER
+   OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+   EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+   PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+   PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+   LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+   NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+   SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==== libpng 1.6.58 — PNG Reference Library License version 2 [libpng-1.6.58.tar.xz] ====
 
@@ -1679,6 +4107,31 @@ support library is itself covered by the above license.
 
 © the Icecast/libshout authors
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/common/avl/avl.c ---
+
+Copyright (C) 1995-1997 by Sam Rushing <rushing@nightmare.com>
+Copyright (C) 2013-2019 by Philipp "ph3-der-loewe" Schafft <lion@lion.leolix.org>
+All Rights Reserved
+
+Permission to use, copy, modify, and distribute this software and
+its documentation for any purpose and without fee is hereby
+granted, provided that the above copyright notice appear in all
+copies and that both that copyright notice and this permission
+notice appear in supporting documentation, and that the name of Sam
+Rushing not be used in advertising or publicity pertaining to
+distribution of the software without specific, written prior
+permission.
+
+SAM RUSHING DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE,
+INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS, IN
+NO EVENT SHALL SAM RUSHING BE LIABLE FOR ANY SPECIAL, INDIRECT OR
+CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT,
+NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
+CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
 ==== libsmb2 6.1 — GNU LGPL 2.1 or later [libsmb2-6.1.tar.gz] ====
 
 © Ronnie Sahlberg
@@ -1744,6 +4197,22 @@ the library -- shall not be considered to be derivative works of the examples.
 
 © VideoLabs and the libspatialaudio authors
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: source/kiss_fft/kiss_fft.c, source/kiss_fft/kiss_fftr.c ---
+
+Copyright (c) 2003-2010, Mark Borgerding
+All rights reserved.
+Copyright (c) 2003-2004, Mark Borgerding
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+Neither the author nor the names of any contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
 ==== Speex 1.2.1 — BSD 3-Clause License (Xiph) [speex-1.2.1.tar.gz] ====
 
 © 2002-2008 Xiph.org Foundation, Jean-Marc Valin and others
@@ -1786,6 +4255,110 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: libspeex/bits.c, libspeex/cb_search.c, libspeex/exc_10_16_table.c, libspeex/exc_10_32_table.c, libspeex/exc_20_32_table.c, libspeex/exc_5_256_table.c, libspeex/exc_5_64_table.c, libspeex/exc_8_128_table.c, libspeex/filters.c, libspeex/hexc_10_32_table.c, libspeex/hexc_table.c, libspeex/lpc.c, libspeex/lsp.c, libspeex/ltp.c, libspeex/modes.c, libspeex/modes_wb.c, libspeex/nb_celp.c, libspeex/quant_lsp.c, libspeex/sb_celp.c, libspeex/speex.c, libspeex/speex_callbacks.c, libspeex/speex_header.c, libspeex/stereo.c, libspeex/vbr.c, libspeex/vq.c, libspeex/window.c ---
+
+Copyright (C) 2002 Jean-Marc Valin
+File: speex_bits.c
+Handles bit packing/unpacking
+Copyright (C) 2002-2006 Jean-Marc Valin
+File: cb_search.c
+File: exc_10_16_table.c
+Codebook for excitation in narrowband CELP mode (3200 bps)
+File: exc_10_32_table.c
+Codebook for excitation in narrowband CELP mode (4000 bps)
+File: exc_20_32_table.c
+Codebook for excitation in narrowband CELP mode (2000 bps)
+File: exc_5_256_table.c
+Codebook for excitation in narrowband CELP mode (12800 bps)
+File: exc_5_64_table.c
+Codebook for excitation in narrowband CELP mode (9600 bps)
+File: exc_8_128_table.c
+Codebook for excitation in narrowband CELP mode (7000 bps)
+File: filters.c
+Various analysis/synthesis filters
+File: hexc_10_32_table.c
+Codebook for high-band excitation in SB-CELP mode (4000 bps)
+File: hexc_table.c
+Codebook for high-band excitation in SB-CELP mode (8000 bps with sign)
+Copyright 1992, 1993, 1994 by Jutta Degener and Carsten Bormann,
+Technische Universitaet Berlin
+Any use of this software is permitted provided that this notice is not
+removed and that neither the authors nor the Technische Universitaet Berlin
+are deemed to have made any representations as to the suitability of this
+software for any purpose nor are held responsible for any defects of
+this software.  THERE IS ABSOLUTELY NO WARRANTY FOR THIS SOFTWARE.
+As a matter of courtesy, the authors request to be informed about uses
+this software has found, about bugs in this software, and about any
+improvements that may be of general interest.
+Berlin, 28.11.1994
+Jutta Degener
+Carsten Bormann
+Code modified by Jean-Marc Valin
+Speex License:
+---------------------------------------------------------------------------*\
+Original copyright
+FILE........: lsp.c
+AUTHOR......: David Rowe
+DATE CREATED: 24/2/93
+Heavily modified by Jean-Marc Valin (c) 2002-2006 (fixed-point,
+optimizations, additional functions, ...)
+This file contains functions for converting Linear Prediction
+Coefficients (LPC) to Line Spectral Pair (LSP) and back. Note that the
+LSP coefficients are not in radians format but in the x domain of the
+unit circle.
+File: ltp.c
+Long-Term Prediction functions
+File: modes.c
+Describes the different modes of the codec
+Copyright (C) 2002-2007 Jean-Marc Valin
+Describes the wideband modes of the codec
+File: nb_celp.c
+File: quant_lsp.c
+LSP vector quantization
+File: sb_celp.c
+File: speex.c
+Basic Speex functions
+File speex_callbacks.c
+Callback handling and in-band signalling
+File: speex_header.c
+Describes the Speex header
+File: stereo.c
+File: vbr.c
+VBR-related routines
+File: vq.c
+Vector quantization
+Copyright (C) 2006 Jean-Marc Valin
+File: window.c
+
+Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions
+   are met:
+
+   - Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+   - Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+   - Neither the name of the Xiph.org Foundation nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+   ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+   LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+   A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE FOUNDATION OR
+   CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+   EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+   PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+   PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+   LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+   NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+   SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
 ==== SpeexDSP 1.2.1 — BSD 3-Clause License (Xiph) [speexdsp-1.2.1.tar.gz] ====
 
 © 2002-2008 Xiph.org Foundation, Jean-Marc Valin and others
@@ -1827,6 +4400,55 @@ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
 LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: libspeexdsp/buffer.c, libspeexdsp/mdf.c, libspeexdsp/preprocess.c, libspeexdsp/resample.c, libspeexdsp/scal.c ---
+
+Copyright (C) 2007 Jean-Marc Valin
+File: buffer.c
+This is a very simple ring buffer implementation. It is not thread-safe
+so you need to do your own locking.
+Copyright (C) 2003-2008 Jean-Marc Valin
+File: mdf.c
+Echo canceller based on the MDF algorithm (see below)
+Copyright (C) 2003 Epic Games (written by Jean-Marc Valin)
+Copyright (C) 2004-2006 Epic Games
+File: preprocess.c
+Preprocessor with denoising based on the algorithm by Ephraim and Malah
+Copyright (C) 2007-2008 Jean-Marc Valin
+Copyright (C) 2008      Thorvald Natvig
+File: resample.c
+Arbitrary resampling code
+Copyright (C) 2006-2008 CSIRO, Jean-Marc Valin, Xiph.Org Foundation
+File: scal.c
+Shaped comb-allpass filter for channel decorrelation
+
+Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are
+   met:
+
+   1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+   2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+   3. The name of the author may not be used to endorse or promote products
+   derived from this software without specific prior written permission.
+
+   THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+   IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+   OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+   DISCLAIMED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+   (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+   SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+   HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+   STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+   ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGE.
 
 ==== libssh2 1.11.1 — BSD 3-Clause License [libssh2-1.11.1.tar.xz] ====
 
@@ -1877,6 +4499,101 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  * USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
  * OF SUCH DAMAGE.
  */
+
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: src/chacha.c ---
+
+chacha-merged.c version 20080118
+D. J. Bernstein
+
+Public domain.
+Copyright not intended 2024.
+
+SPDX-License-Identifier: SAX-PD-2.0
+
+--- file notice: src/channel.c, src/comp.c, src/crypt.c, src/global.c, src/keepalive.c, src/kex.c, src/knownhost.c, src/mac.c, src/misc.c, src/packet.c, src/pem.c, src/publickey.c, src/scp.c, src/session.c, src/sftp.c, src/transport.c, src/userauth.c, src/userauth_kbd_packet.c, src/version.c ---
+
+Copyright (C) Sara Golemon <sarag@libssh2.org>
+Copyright (C) Mikhail Gusarov <dottedmag@dottedmag.net>
+Copyright (C) Daniel Stenberg
+All rights reserved.
+Copyright (C) Daniel Stenberg <daniel@haxx.se>
+Copyright (C) Simon Josefsson <simon@josefsson.org>
+Copyright (C) Lars Nordin <Lars.Nordin@SDlabs.se>
+Copyright (C) Simon Josefsson
+Copyright (C) Mikhail Gusarov
+Copyright (C) The Written Word, Inc.
+Copyright (C) Eli Fant <elifantu@mail.ru>
+Copyright (C) Xaver Loppenstedt <xaver@loppenstedt.de>
+
+Redistribution and use in source and binary forms,
+with or without modification, are permitted provided
+that the following conditions are met:
+
+  Redistributions of source code must retain the above
+  copyright notice, this list of conditions and the
+  following disclaimer.
+
+  Redistributions in binary form must reproduce the above
+  copyright notice, this list of conditions and the following
+  disclaimer in the documentation and/or other materials
+  provided with the distribution.
+
+  Neither the name of the copyright holder nor the names
+  of any other contributors may be used to endorse or
+  promote products derived from this software without
+  specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND
+CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
+USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGE.
+
+SPDX-License-Identifier: BSD-3-Clause
+
+--- file notice: src/cipher-chachapoly.c ---
+
+Copyright (c) 2013 Damien Miller <djm@mindrot.org>
+Adapted by Will Cosgrove <will@panic.com> for libssh2
+
+Permission to use, copy, modify, and distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+SPDX-License-Identifier: BSD-2-Clause
+
+--- file notice: src/crypto.c ---
+
+Copyright (C) Viktor Szakats
+
+SPDX-License-Identifier: BSD-3-Clause
+
+--- file notice: src/poly1305.c ---
+
+Public Domain poly1305 from Andrew Moon
+poly1305-donna-unrolled.c from https://github.com/floodyberry/poly1305-donna
+Copyright not intended 2024.
+
+SPDX-License-Identifier: SAX-PD-2.0
 
 ==== TagLib 1.13.1 — GNU LGPL 2.1 (or MPL 1.1; used under the LGPL 2.1) [taglib-1.13.1.tar.gz] ====
 
@@ -1975,6 +4692,60 @@ OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+Notices in the headers of the compiled source files that the files above do not already reproduce (licence and copyright lines as they appear in each file):
+
+--- file notice: ixml/src/attr.c, ixml/src/element.c, ixml/src/ixml.c, ixml/src/ixmlmembuf.c, ixml/src/ixmlparser.c, ixml/src/namedNodeMap.c, ixml/src/node.c, ixml/src/nodeList.c, upnp/sample/common/sample_util.c, upnp/src/api/upnpapi.c, upnp/src/api/upnpdebug.c, upnp/src/api/upnptools.c, upnp/src/gena/gena_callback2.c, upnp/src/gena/gena_ctrlpt.c, upnp/src/gena/gena_device.c, upnp/src/genlib/miniserver/miniserver.c, upnp/src/genlib/net/http/httpparser.c, upnp/src/genlib/net/http/httpreadwrite.c, upnp/src/genlib/net/http/parsetools.c, upnp/src/genlib/net/http/statcodes.c, upnp/src/genlib/net/http/webserver.c, upnp/src/genlib/net/sock.c, upnp/src/genlib/service_table/service_table.c, upnp/src/genlib/util/membuffer.c, upnp/src/genlib/util/strintmap.c, upnp/src/soap/soap_ctrlpt.c, upnp/src/soap/soap_device.c, upnp/src/ssdp/ssdp_ctrlpt.c, upnp/src/ssdp/ssdp_device.c, upnp/src/ssdp/ssdp_server.c, upnp/src/threadutil/FreeList.c, upnp/src/threadutil/LinkedList.c, upnp/src/threadutil/ThreadPool.c, upnp/src/threadutil/TimerThread.c, upnp/src/urlconfig/urlconfig.c ---
+
+Copyright (c) 2000-2003 Intel Corporation
+All rights reserved.
+Copyright (c) 2012 France Telecom All rights reserved.
+Copyright (C) 2011-2012 France Telecom All rights reserved.
+Copyright (C) 2012 France Telecom All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+- Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright notice,
+this list of conditions and the following disclaimer in the documentation
+and/or other materials provided with the distribution.
+- Neither name of Intel Corporation nor the names of its contributors
+may be used to endorse or promote products derived from this software
+without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL INTEL OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- file notice: upnp/src/uuid/sysdep.c, upnp/src/uuid/uuid.c ---
+
+Copyright (c) 1990- 1993, 1996 Open Software Foundation, Inc.
+Copyright (c) 1989 by Hewlett-Packard Company, Palo Alto, Ca. &
+Digital Equipment Corporation, Maynard, Mass.
+Copyright (c) 1998 Microsoft.
+To anyone who acknowledges that this file is provided "AS IS"
+
+without any express or implied warranty: permission to use, copy,
+modify, and distribute this file for any purpose is hereby
+granted without fee, provided that the above copyright notices and
+this notice appears in all source code copies, and that none of
+the names of Open Software Foundation, Inc., Hewlett-Packard
+Company, or Digital Equipment Corporation be used in advertising
+or publicity pertaining to distribution of the software without
+specific, written prior permission.  Neither Open Software
+Foundation, Inc., Hewlett-Packard Company, Microsoft, nor Digital Equipment
+Corporation makes any representations about the suitability of
+this software for any purpose.
+
 ==== UTF8-CPP (with TagLib) 3.2.5 — Boost Software License 1.0 [utfcpp-3.2.5.tar.gz] ====
 
 © 2006 Nemanja Trifunovic
@@ -2043,6 +4814,34 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ==== libvpx (VP8/VP9) 1.16.0 — BSD 3-Clause License; WebM additional IP rights grant [libvpx-1.16.0.tar.gz] ====
 
 © 2010, The WebM Project authors
+
+--- file notice: vpx_ports/cpu-features.c, cpu-features.h (from the Android NDK, sources/android/cpufeatures) ---
+
+Copyright (C) 2010 The Android Open Source Project
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+ * Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+ * Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED
+AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.
 
 --- LICENSE ---
 
@@ -2131,6 +4930,262 @@ Copyright notice:
 
   Jean-loup Gailly        Mark Adler
   jloup@gzip.org          madler@alumni.caltech.edu
+
+==== FreeType 2.14.3 — files under their own licence (the FreeType License itself is a separate text on this page) [freetype-2.14.3.tar.xz] ====
+
+--- src/bdf/README (licence of the BDF/PCF driver; src/bdf also covers include/freetype/internal/fthash.h) ---
+
+                  FreeType font driver for BDF fonts
+
+                       Francesco Zappa Nardelli
+                  <francesco.zappa.nardelli@ens.fr>
+
+
+Introduction
+************
+
+BDF (Bitmap Distribution Format) is a bitmap font format defined by Adobe,
+which is intended to be easily understood by both humans and computers.
+This code implements a BDF driver for the FreeType library, following the
+Adobe Specification V 2.2.  The specification of the BDF font format is
+available from Adobe's web site:
+
+  https://adobe-type-tools.github.io/font-tech-notes/pdfs/5005.BDF_Spec.pdf
+
+Many good bitmap fonts in bdf format come with XFree86 (www.XFree86.org).
+They do not define vertical metrics, because the X Consortium BDF
+specification has removed them.
+
+
+Encodings
+*********
+
+[This section is out of date, retained for historical reasons.  BDF
+ properties can be retrieved with `FT_Get_BDF_Property`, character set ID
+ values with `FT_Get_BDF_Charset_ID`.]
+
+The variety of encodings that accompanies bdf fonts appears to encompass the
+small set defined in freetype.h.  On the other hand, two properties that
+specify encoding and registry are usually defined in bdf fonts.
+
+I decided to make these two properties directly accessible, leaving to the
+client application the work of interpreting them.  For instance:
+
+
+  #include FT_INTERNAL_BDF_TYPES_H
+
+  FT_Face          face;
+  BDF_Public_Face  bdfface;
+
+
+  FT_New_Face( library, ..., &face );
+
+  bdfface = (BDF_Public_Face)face;
+
+  if ( ( bdfface->charset_registry == "ISO10646" ) &&
+       ( bdfface->charset_encoding == "1" )        )
+    [..]
+
+
+Thus the driver always exports `ft_encoding_none' as face->charmap.encoding.
+FT_Get_Char_Index's behavior is unmodified, that is, it converts the ULong
+value given as argument into the corresponding glyph number.
+
+If the two properties are not available, Adobe Standard Encoding should be
+assumed.
+
+
+Anti-Aliased Bitmaps
+********************
+
+The driver supports an extension to the BDF format as used in Mark Leisher's
+xmbdfed bitmap font editor.  Microsoft's SBIT tool expects bitmap fonts in
+that format for adding anti-aliased them to TrueType fonts.  It introduces a
+fourth field to the `SIZE' keyword which gives the bpp value (bits per
+pixel) of the glyph data in the font.  Possible values are 1 (the default),
+2 (four gray levels), 4 (16 gray levels), and 8 (256 gray levels).  The
+driver returns either a bitmap with 1 bit per pixel or a pixmap with 8bits
+per pixel (using 4, 16, and 256 gray levels, respectively).
+
+
+Known problems
+**************
+
+- A font is entirely loaded into memory.  Obviously, this is not the Right
+  Thing(TM).  If you have big fonts I suggest you convert them into PCF
+  format (using the bdftopcf utility): the PCF font drive of FreeType can
+  perform incremental glyph loading.
+
+When I have some time, I will implement on-demand glyph parsing.
+
+- Except for encodings properties, client applications have no visibility of
+  the PCF_Face object.  This means that applications cannot directly access
+  font tables and must trust FreeType.
+
+- Currently, glyph names are ignored.
+
+  I plan to give full visibility of the BDF_Face object in an upcoming
+  revision of the driver, thus implementing also glyph names.
+
+- As I have never seen a BDF font that defines vertical metrics, vertical
+  metrics are (parsed and) discarded.  If you own a BDF font that defines
+  vertical metrics, please let me know (I will implement them in 5-10
+  minutes).
+
+
+License
+*******
+
+Copyright (C) 2001-2002 by Francesco Zappa Nardelli
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+*** Portions of the driver (that is, bdflib.c and bdf.h):
+
+Copyright 2000 Computing Research Labs, New Mexico State University
+Copyright 2001-2002, 2011 Francesco Zappa Nardelli
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the "Software"),
+to deal in the Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.  IN NO EVENT SHALL
+THE COMPUTING RESEARCH LAB OR NEW MEXICO STATE UNIVERSITY BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT
+OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Credits
+*******
+
+This driver is based on excellent Mark Leisher's bdf library.  If you
+find something good in this driver you should probably thank him, not
+me.
+
+--- src/pcf/README (licence of the BDF/PCF driver; src/bdf also covers include/freetype/internal/fthash.h) ---
+
+                  FreeType font driver for PCF fonts
+
+                       Francesco Zappa Nardelli
+                  <francesco.zappa.nardelli@ens.fr>
+
+
+Introduction
+************
+
+PCF (Portable Compiled Format) is a binary bitmap font format, largely used
+in X world. This code implements a PCF driver for the FreeType library.
+Glyph images are loaded into memory only on demand, thus leading to a small
+memory footprint.
+
+Information on the PCF font format can only be worked out from
+`pcfread.c', and `pcfwrite.c', to be found, for instance, in the XFree86
+(www.xfree86.org) source tree (xc/lib/font/bitmap/).
+
+Many good bitmap fonts in bdf format come with XFree86: they can be
+compiled into the pcf format using the `bdftopcf' utility.
+
+
+Supported hardware
+******************
+
+The driver has been tested on linux/x86 and sunos5.5/sparc.  In both
+cases the compiler was gcc.  When back in Paris, I will test it also
+on linux/alpha.
+
+
+Encodings
+*********
+
+Use `FT_Get_BDF_Charset_ID' to access the encoding and registry.
+
+The driver always exports `ft_encoding_none' as face->charmap.encoding.
+FT_Get_Char_Index() behavior is unmodified, that is, it converts the ULong
+value given as argument into the corresponding glyph number.
+
+
+Known problems
+**************
+
+- dealing explicitly with encodings breaks the uniformity of FreeType 2
+  API.
+
+- except for encodings properties, client applications have no
+  visibility of the PCF_Face object.  This means that applications
+  cannot directly access font tables and are obliged to trust
+  FreeType.
+
+- currently, glyph names and ink_metrics are ignored.
+
+I plan to give full visibility of the PCF_Face object in the next
+release of the driver, thus implementing also glyph names and
+ink_metrics.
+
+- height is defined as (ascent - descent).  Is this correct?
+
+- if unable to read size information from the font, PCF_Init_Face
+  sets available_size->width and available_size->height to 12.
+
+- too many english grammar errors in the readme file :-(
+
+
+License
+*******
+
+Copyright (C) 2000 by Francesco Zappa Nardelli
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Credits
+*******
+
+Keith Packard wrote the pcf driver found in XFree86.  His work is at
+the same time the specification and the sample implementation of the
+PCF format.  Undoubtedly, this driver is inspired from his work.
 
 ==== Parts of VLC under permissive licences (VLC itself: GNU LGPL 2.1 or later) ====
 

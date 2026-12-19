@@ -87,6 +87,7 @@ members (`-keep class org.videolan.libvlc.** { *; }`), so they stay identifiable
 | `libvlcjni-0c32e70a-tvium-lgpl1.tar.xz` | libvlcjni at `0c32e70a` with our 2 patches applied (`git archive` of commit `b49cd6e8571df1561c993778386d802b06c2c9a3`) — includes the Java sources compiled into the app and the patched `compile-libvlc.sh` |
 | `libvlcjni-0c32e70a-upstream.tar.xz` | libvlcjni at `0c32e70a`, unpatched |
 | 58 contrib tarballs (`dav1d-1.5.4.tar.xz` … `zlib-1.3.2.tar.xz`) + `fluidlite-….githash` | every third-party source VLC's contrib system compiled for this build, byte-identical to the upstream releases (57 of them match the SHA-512 in VLC's `contrib/src/*/SHA512SUMS`; FluidLite is a git snapshot VLC's contrib system makes itself). VLC applies its own contrib patches from `contrib/src/<name>/` in the VLC tree above |
+| `ndk-28.2.13676358-cpufeatures.tar.xz` | `cpu-features.c`/`.h` (with their `NOTICE`, `README.md`) from the Android NDK 28.2.13676358 (`sources/android/cpufeatures`), which VLC's libvpx recipe copies into the libvpx tree (`contrib/src/vpx/rules.mak`); byte-identical to the copy that was compiled |
 | `vlc-extras-tools-build-tools.tar` | the build tools' tarballs (see above) |
 | `SHA256SUMS` | SHA-256 of every asset (also in [`libvlc/release-SHA256SUMS.txt`](libvlc/release-SHA256SUMS.txt)) |
 
@@ -193,6 +194,8 @@ decoders ac3, eac3, dca, truehd, mlp, mp3, built as shared libraries for arm64-v
 armeabi-v7a and x86_64 with NDK 28.2.13676358, API 24. Media3's JNI bridge
 `libffmpegJNI.so` (Apache-2.0, `ffmpeg_jni.cc` of androidx/media 1.11.1) links them dynamically.
 
+- Notices: [`ffmpeg/THIRD-PARTY-NOTICES.txt`](ffmpeg/THIRD-PARTY-NOTICES.txt) (FFmpeg's `LICENSE.md`, the IJG
+  credit, and the MIT/BSD/IJG headers of the compiled files; the same text the app shows).
 - Recipe: [`ffmpeg/build.sh`](ffmpeg/build.sh), [`ffmpeg/jni/CMakeLists.txt`](ffmpeg/jni/CMakeLists.txt)
   (same recipe as the app's, versions written in; `build.sh print-dir` ends in
   `media3-1.11.1_ffmpeg-8.1.3_ndk-28.2.13676358_api24_1ca1860724/out`), and the build's record
@@ -224,7 +227,9 @@ Replacing them works as for libVLC above (they are loaded by `libffmpegJNI.so` t
   [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt) (Media3, libc++).
 - Every library linked into `libvlc.so`, its version, licence and its own licence and notice
   files: [`libvlc/THIRD-PARTY-NOTICES.txt`](libvlc/THIRD-PARTY-NOTICES.txt) (the same text the
-  app shows under Settings › About › Open-source licenses).
+  app shows under Settings › About › Open-source licenses), including the header notices of files
+  that a library bundles under their own terms (found by mapping every compiled object of the
+  build to its source file).
 - Our patches, scripts and this README: LGPL-2.1-or-later (patches to VLC/libvlcjni follow the
   licence of the file they change).
 
