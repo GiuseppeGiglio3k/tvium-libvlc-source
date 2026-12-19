@@ -1,0 +1,5 @@
+objects: 220 {'depfile': 220}
+files checked: 475 {'lgpl': 458, 'none': 17}
+relicensed upstream (FFmpeg 6fa44faf5d61 (07.12.2026)): libavcodec/aarch64/ac3dsp_init_aarch64.c built, header now lgpl, symbols: ff_ac3dsp_init_aarch64
+relicensed upstream (FFmpeg 6fa44faf5d61 (07.12.2026)): libavcodec/aarch64/ac3dsp_neon.S built, header now lgpl, symbols: ff_ac3_exponent_min_neon ff_ac3_extract_exponents_neon ff_ac3_sum_square_butterfly_float_neon ff_ac3_sum_square_butterfly_int32_neon ff_float_to_fixed24_neon
+relicensed upstream (FFmpeg 2f2d6f21eb19 (07.12.2026)): libavutil/aarch64/crc.S built, header now lgpl, symbols: ff_crc32_aarch64

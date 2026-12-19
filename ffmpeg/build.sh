@@ -14,7 +14,12 @@
 #   * Media3's JNI bridge libffmpegJNI.so (ffmpeg_jni.cc, Apache-2.0), linked
 #     dynamically against them (jni/CMakeLists.txt);
 #   * for ABIs arm64-v8a, armeabi-v7a, x86_64; NDK and minSdk from
-#     the values below; every .so linked with max-page-size=16384.
+#     the values below; every .so linked with max-page-size=16384;
+#   * with FFmpeg's upstream commits 2f2d6f21eb19 and 6fa44faf5d61 (patches/, 07.12.2026):
+#     libavutil/aarch64/crc.S and libavcodec/aarch64/ac3dsp_* carry a GPL-2+ header in
+#     8.1.3 and were relicensed to LGPL-2.1+ by their authors (comments only);
+#   * licence gate: ../libvlc/gplscan.py --objects checks the source and headers of every
+#     object (GPLSCAN-<abi>.txt).
 # and copies Media3's decoder_ffmpeg Java sources (minus the video renderer)
 # next to them. :core:ffmpeg compiles those sources and packages the .so files.
 #
@@ -64,7 +69,13 @@ ABIS=(arm64-v8a armeabi-v7a x86_64)
 # decoder decodes every layer). mlp: Media3's supported-formats table lists it with
 # truehd (shared code path). No aac/flac/opus/vorbis: MediaCodec covers them everywhere.
 DECODERS=(ac3 eac3 dca truehd mlp mp3)
-RECIPE_REV=2   # bump when anything below changes in a way the hash cannot see
+RECIPE_REV=3   # bump when anything below changes in a way the hash cannot see
+# Upstream FFmpeg commits applied to the release tarball (git format-patch files, unchanged).
+FFMPEG_PATCHES=(
+  "0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch 2f2d6f21eb194ff127344c3b0d038f5069182cfa"
+  "0002-aarch64-Relicense-AC-3-NEON-code.patch 6fa44faf5d61db3d4bedbf951adcd70cb7f5d0a4"
+)
+GPLSCAN="$HERE/../libvlc/gplscan.py"
 
 COMMON_CONFIGURE=(
   --target-os=android --enable-cross-compile
@@ -107,6 +118,7 @@ recipe_hash() {
     echo "abis=${ABIS[*]}"; printf '%s\n' "${COMMON_CONFIGURE[@]}"
     for a in "${ABIS[@]}"; do abi_configure "$a"; done
     echo "$MEDIA3_FILES"; cat "$HERE/jni/CMakeLists.txt"
+    printf '%s\n' "${FFMPEG_PATCHES[@]}"; cat "$HERE"/patches/*.patch
   } | shasum -a 256 | cut -c1-10
 }
 KEY="media3-${MEDIA3_VERSION}_ffmpeg-${FFMPEG_VERSION}_ndk-${NDK_VERSION}_api${MIN_API}_$(recipe_hash)"
@@ -168,9 +180,21 @@ fetch_sources() {
     [[ -f "$dest" ]] || fetch "$MEDIA3_RAW/$path" "$dest"
     verify "$dest" "$sha"
   done <<< "$MEDIA3_FILES"
-  if [[ ! -f "$DIR/ffmpeg-src/configure" ]]; then
+  if [[ ! -f "$DIR/ffmpeg-src/.patched" ]]; then
     rm -rf "$DIR/ffmpeg-src"; mkdir -p "$DIR/ffmpeg-src"
     tar -xJf "$tarball" -C "$DIR/ffmpeg-src" --strip-components=1
+    local p
+    for p in "${FFMPEG_PATCHES[@]}"; do
+      log "applying upstream FFmpeg ${p#* } (${p%% *})"
+      patch -d "$DIR/ffmpeg-src" -p1 --forward --batch --quiet < "$HERE/patches/${p%% *}" \
+        || die "patch ${p%% *} does not apply to FFmpeg $FFMPEG_VERSION"
+    done
+    local f
+    for f in libavutil/aarch64/crc.S libavcodec/aarch64/ac3dsp_neon.S libavcodec/aarch64/ac3dsp_init_aarch64.c; do
+      grep -q "GNU Lesser General Public" "$DIR/ffmpeg-src/$f" || die "$f still without the LGPL header"
+    done
+    find "$DIR/ffmpeg-src" -name '*.orig' -delete
+    touch "$DIR/ffmpeg-src/.patched"
   fi
 }
 
@@ -194,6 +218,10 @@ build_ffmpeg_abi() { # abi
   log "$abi: make"
   ( cd "$bdir" && make -j"$(jobs)" > make.out 2>&1 && make install-libs install-headers > install.out 2>&1 ) \
     || { tail -40 "$bdir/make.out" >&2; die "$abi: make failed"; }
+  # Licence gate: every object of the three shared objects, its source and its headers (compiler .d files).
+  mkdir -p "$DIR/scan"
+  LLVM_NM="$TC/llvm-nm" python3 -I "$GPLSCAN" --objects "$bdir" "$DIR/ffmpeg-src" "$DIR/scan/GPLSCAN-$abi.txt" >&2 \
+    || die "$abi: licence gate failed (see $DIR/scan/GPLSCAN-$abi.txt)"
   touch "$prefix/.done"
 }
 
@@ -240,6 +268,10 @@ write_info() {
     echo "FFmpeg $FFMPEG_VERSION (LGPL-2.1-or-later), shared objects libavcodec.so libavutil.so libswresample.so"
     echo "  source: $FFMPEG_URL"
     echo "  sha256: $FFMPEG_SHA256"
+    echo "  patches (upstream FFmpeg commits, applied unchanged; licence headers only):"
+    local p; for p in "${FFMPEG_PATCHES[@]}"; do
+      echo "    ${p%% *} commit ${p#* } sha256 $(shasum -a 256 "$HERE/patches/${p%% *}" | cut -c1-64)"
+    done
     echo "Media3 decoder_ffmpeg $MEDIA3_VERSION (Apache-2.0): https://github.com/androidx/media/tree/$MEDIA3_VERSION/libraries/decoder_ffmpeg"
     echo "NDK $NDK_VERSION, minSdk $MIN_API, ABIs ${ABIS[*]}, max-page-size 16384"
     echo "decoders: ${DECODERS[*]}"
@@ -271,6 +303,7 @@ cmd_android() {
   cp "$DIR/src/media3/libraries/decoder_ffmpeg/proguard-rules.txt" "$DIR/stage/proguard-rules.txt"
   cp "$DIR/src/media3/LICENSE" "$DIR/stage/LICENSE-media3.txt"
   cp "$DIR/ffmpeg-src/COPYING.LGPLv2.1" "$DIR/stage/COPYING.LGPLv2.1"
+  for a in "${ABIS[@]}"; do cp "$DIR/scan/GPLSCAN-$a.txt" "$DIR/stage/"; done
   write_info "$DIR/stage/BUILD-INFO.txt"
   rm -rf "$OUT"; mv "$DIR/stage" "$OUT"
   touch "$DIR/.complete-android"
@@ -323,5 +356,5 @@ case "${1:-}" in
   clips)     cmd_clips "${2:-}" ;;
   print-dir) echo "$OUT" ;;
   info)      write_info /dev/stdout ;;
-  *) sed -n '2,30p' "$0"; exit 2 ;;
+  *) sed -n '2,37p' "$0"; exit 2 ;;
 esac

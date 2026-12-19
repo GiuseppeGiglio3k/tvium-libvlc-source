@@ -1,6 +1,6 @@
 TVium Android — libVLC without GPL code (tools/libvlc/build.sh)
-key: libvlc-3.7.8-lgpl1_jni-0c32e70a_vlc-84177b22_ndk-28.2.13676358_9f00487f95
-version: 3.7.8-lgpl1 (reproduces org.videolan.android:libvlc-all:3.7.8 minus its GPL parts)
+key: libvlc-3.7.8-lgpl2_jni-0c32e70a_vlc-84177b22_ndk-28.2.13676358_beb2efcb7d
+version: 3.7.8-lgpl2 (reproduces org.videolan.android:libvlc-all:3.7.8 minus its GPL parts)
 licence: libvlc.so as a whole LGPL-3.0-or-later (VLC/libvlcjni LGPL-2.1-or-later; GnuTLS LGPL-2.1+;
          Nettle and GMP under LGPL-3.0+ — the contrib mode 'l': Lesser GPL version 3, with advertisement clauses)
 libvlcjni: https://code.videolan.org/videolan/libvlcjni.git @ 0c32e70aff29b01a67f5c734f9f7fd72070bbe7b (branch libvlcjni-3.x)
@@ -31,6 +31,7 @@ patches applied to VLC (libvlcjni/libvlc/patches, upstream):
 patches by TVium (tools/libvlc/patches, LGPL):
   vlc/0001-deinterlace-yadif-lgpl.patch sha256 1f22450296474d9289b48bf593b65fbbc18b4509f6ccff1a43b3d42081d93b84
   vlc/0002-contrib-android-nasm-on-apple-silicon.patch sha256 571fcef887d29a3973e111673a9123b78beaab4346096bf4a5a612755ba34ec7
+  vlc/0003-contrib-ffmpeg-aarch64-lgpl-headers.patch sha256 1509a0f3e5621c7afcd8d0a86402f3832cd34904f040fd1eff9f567c24ca596c
   libvlcjni/0001-libvlc-drop-gpl-renderer-discoverer.patch sha256 31e46963e08f307a06a3c718113c6a9d1a1a8d513563fbedf2e581ddaeefaec3
   libvlcjni/0002-buildsystem-lgpl-only-recipe.patch sha256 e9dfc3ba07035dfaea323c8030b50e387d03cbb64af0ab2de114ccf020111f52
   host/0001-contrib-vpx-nasm-on-apple-silicon.patch sha256 811518600f5d3fbeb1a0c9f94808639e6ab77ec2b5c0acfd55254ef2f529cd62

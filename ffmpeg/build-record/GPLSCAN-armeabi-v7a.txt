@@ -1,0 +1,5 @@
+objects: 232 {'depfile': 232}
+files checked: 488 {'lgpl': 471, 'none': 17}
+relicensed upstream, not built here: libavcodec/aarch64/ac3dsp_init_aarch64.c
+relicensed upstream, not built here: libavcodec/aarch64/ac3dsp_neon.S
+relicensed upstream, not built here: libavutil/aarch64/crc.S

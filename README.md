@@ -5,8 +5,8 @@ under the GNU Lesser General Public License:
 
 | Library in the APK | Licence | Release with the complete corresponding source |
 |---|---|---|
-| `lib/<abi>/libvlc.so`, `lib/<abi>/libvlcjni.so` and the Java classes `org.videolan.libvlc.*` (libVLC for Android, second playback engine) | **LGPL-3.0-or-later** as a whole (see [Licences](#licences)) | [`libvlc-3.7.8-lgpl1`](../../releases/tag/libvlc-3.7.8-lgpl1) |
-| `lib/<abi>/libavcodec.so`, `libavutil.so`, `libswresample.so` (FFmpeg 8.1.3, audio decoders for Media3) | **LGPL-2.1-or-later** | [`ffmpeg-8.1.3-tvium1`](../../releases/tag/ffmpeg-8.1.3-tvium1) |
+| `lib/<abi>/libvlc.so`, `lib/<abi>/libvlcjni.so` and the Java classes `org.videolan.libvlc.*` (libVLC for Android, second playback engine) | **LGPL-3.0-or-later** as a whole (see [Licences](#licences)) | [`libvlc-3.7.8-lgpl2`](../../releases/tag/libvlc-3.7.8-lgpl2) |
+| `lib/<abi>/libavcodec.so`, `libavutil.so`, `libswresample.so` (FFmpeg 8.1.3, audio decoders for Media3) | **LGPL-2.1-or-later** | [`ffmpeg-8.1.3-tvium2`](../../releases/tag/ffmpeg-8.1.3-tvium2) |
 
 This repository holds the build recipes, our patches, the licence texts and the third-party
 notices; the releases hold the source archives (VLC and libvlcjni at the exact commits with
@@ -19,9 +19,37 @@ Questions, or a copy of the source on a physical medium: **support@tvium.app**
 
 This is a technical compliance record, not legal advice.
 
+### Licence change of three FFmpeg files (19.12.2026)
+
+FFmpeg 8.1.2 and 8.1.3 (the versions in both builds) contain three files for 64-bit ARM that
+were added with a **GPL-2.0-or-later** header, unlike the rest of the code they belong to:
+
+| File | Upstream commit (07.12.2026) | Why, in the authors' words |
+|---|---|---|
+| `libavutil/aarch64/crc.S` | [`2f2d6f21eb194ff127344c3b0d038f5069182cfa`](https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/2f2d6f21eb194ff127344c3b0d038f5069182cfa) "avutil/aarch64/crc: relicense to LGPL 2.1" (Zhao Zhili) | "The file was added with a GPL header due to my copy-paste mistake." |
+| `libavcodec/aarch64/ac3dsp_neon.S`, `libavcodec/aarch64/ac3dsp_init_aarch64.c` | [`6fa44faf5d61db3d4bedbf951adcd70cb7f5d0a4`](https://code.ffmpeg.org/FFmpeg/FFmpeg/commit/6fa44faf5d61db3d4bedbf951adcd70cb7f5d0a4) "aarch64: Relicense AC-3 NEON code" (Geoff Hill) | "My previous commit b69486ea18ed added 2 new files using GPL headers. The NEON code was derived from an earlier LGPL version. These new files should have used LGPL to match the rest of the AC-3 codec." |
+
+Their authors relicensed them to **LGPL-2.1-or-later** upstream (also on the GitHub mirror
+github.com/FFmpeg/FFmpeg; the patch files here are identical to code.ffmpeg.org's apart from the
+abbreviated `index` hashes). Both builds now apply these two commits, unchanged, as patches: the
+FFmpeg audio build to the release tarball ([`ffmpeg/patches/`](ffmpeg/patches)), libVLC through its
+contrib system ([`libvlc/patches/vlc/0003-contrib-ffmpeg-aarch64-lgpl-headers.patch`](libvlc/patches/vlc/0003-contrib-ffmpeg-aarch64-lgpl-headers.patch)
+adds them to `contrib/src/ffmpeg/`). They change comments only: the compiled code is the same
+before and after (checked on the three arm64 objects of the libVLC contrib build: identical
+`.text` and disassembly; the objects differ only in the embedded build path). The files are compiled into the arm64-v8a libraries only (`libvlc.so`, `libavcodec.so`,
+`libavutil.so`). The earlier releases `libvlc-3.7.8-lgpl1` and `ffmpeg-8.1.3-tvium1` were built
+without these patches and are superseded by `libvlc-3.7.8-lgpl2` and `ffmpeg-8.1.3-tvium2`.
+
+The licence gate (`libvlc/gplscan.py`) had checked VLC's own files but not the third-party
+libraries linked into `libvlc.so`, which is how these three files went unnoticed. It now also
+traces every object in every contrib archive (`contrib/<triple>/lib/*.a`, matched by its bytes to
+the compiled object) to its source and headers, and the FFmpeg build runs it over all its objects
+(`gplscan.py --objects`). Reports: `libvlc/build-record/GPLSCAN-<abi>.txt`,
+`ffmpeg/build-record/GPLSCAN-<abi>.txt` — no GPL-only file in any linked object, for every ABI.
+
 ---
 
-## 1. libVLC 3.7.8-lgpl1
+## 1. libVLC 3.7.8-lgpl2
 
 ### What it is
 
@@ -44,6 +72,7 @@ The same libVLC that VideoLAN publishes as `org.videolan.android:libvlc-all:3.7.
   | `libvlcjni/0002-buildsystem-lgpl-only-recipe.patch` | the recipe: no Lua, zvbi, x264/x26410b, postproc, libdvdcss/dvdread/dvdnav, gettext; GPL modules off the static module list; 32-bit ARM with the same NDK at API 24 |
   | `vlc/0001-deinterlace-yadif-lgpl.patch` | VLC's `yadif.h`/`yadif_template.h` (an old GPL copy of FFmpeg's yadif) replaced by the C line filter of FFmpeg 8.1.3 `libavfilter/vf_yadif.c` (LGPL-2.1+); output bit-identical |
   | `vlc/0002-contrib-android-nasm-on-apple-silicon.patch` | build plumbing: nasm instead of the NDK's x86_64-only yasm on Apple-silicon hosts (x86 targets only) |
+  | `vlc/0003-contrib-ffmpeg-aarch64-lgpl-headers.patch` | adds FFmpeg's upstream commits `2f2d6f21eb19` and `6fa44faf5d61` to the contrib FFmpeg: `libavutil/aarch64/crc.S`, `libavcodec/aarch64/ac3dsp_neon.S`, `ac3dsp_init_aarch64.c` from GPL-2.0+ to LGPL-2.1+ (headers only; see above) |
   | `host/0001-contrib-vpx-nasm-on-apple-silicon.patch` | build plumbing for libvpx on x86 targets on Apple-silicon hosts; changes no shipped code |
 
 - **ABIs** `arm64-v8a`, `x86_64`, `armeabi-v7a`; **NDK** `28.2.13676358`; API 21 (64-bit) /
@@ -57,7 +86,7 @@ The same libVLC that VideoLAN publishes as `org.videolan.android:libvlc-all:3.7.
   (`vlc-extras-tools-build-tools.tar`). They are build tools only; nothing of them is in the app.
 
 Build key (the cache directory name, a hash over the recipe and the patches):
-`libvlc-3.7.8-lgpl1_jni-0c32e70a_vlc-84177b22_ndk-28.2.13676358_9f00487f95`.
+`libvlc-3.7.8-lgpl2_jni-0c32e70a_vlc-84177b22_ndk-28.2.13676358_beb2efcb7d`.
 [`libvlc/build-record/BUILD-INFO.txt`](libvlc/build-record/BUILD-INFO.txt) is the build's own
 record: patches with SHA-256, the VLC `configure` line per ABI, the contribs built per ABI, and
 every contrib tarball with SHA-256 and origin URL.
@@ -65,28 +94,28 @@ every contrib tarball with SHA-256 and origin URL.
 ### The files the app ships
 
 These are the libraries in the APK built from this key (unchanged by APK signing; identical in
-every app version built from this key, checked against the dev release build of 19.12.2026):
+every app version built from this key, checked against the dev release build of 19.12.2026, 18:50):
 
 | ABI | `libvlc.so` (SHA-256) | `libvlcjni.so` (SHA-256) |
 |---|---|---|
-| arm64-v8a | `bb4f852cce52ccfaff89571e63d6f4c5859b03a97a9c7783599ae5e03c6ede48` | `cac191ce9581dd5e4cca02eb0a1b41f572153e0f222e36ed345a908b0a3d1421` |
-| x86_64 | `080d49ab694a09b3af686a66214ca4448aba72f5088768d5018fd90fc2273599` | `b9a190569adeed6ecfb4ed177ac45554276b90d6cf35f4f5d3c4f3e4ec0b7102` |
-| armeabi-v7a | `042175bed00eec34a6fdf5b67babebce0ae5af4cf63a44b94ab51c8b8ae4ab22` | `4b58cfc971a89aff96bdf7d61f551016a5cdce9ea84de5710f7707bbf88b9204` |
+| arm64-v8a | `e116b38f55c9bf5793fa5bd1b30c4eab4e96c3c96f45c4435242fea5192e5fac` | `9a7823b013d7c67404372cc23bf2e4d4573a6c46a40e939b7a0cd1bb8c23efc3` |
+| x86_64 | `3e8646c433c616d6b07eb393d92e0ce94943a174805169a33a1d7e9bb97922b7` | `fbd44fe8c263a6f2b1755ebcbf450c4aea2db82c85a059a701d8b5d34ba68b1d` |
+| armeabi-v7a | `148210bc62334f7b1c0c3d52edcaa9a45f5d0da155e0ecc02e55e1f8def845c9` | `3e7dbfd6ac32954aadc6a34fc4e144edc57b70f23a71b9cceb55e07053d58170` |
 
 `libc++_shared.so` next to them is the NDK's, unmodified (LLVM, Apache-2.0 WITH LLVM-exception).
 The Java classes `org.videolan.libvlc.*` (libvlcjni's `libvlc/src`, LGPL-2.1+) are compiled into
 the app's `classes*.dex`; the app's R8 configuration keeps all of them with their names and
 members (`-keep class org.videolan.libvlc.** { *; }`), so they stay identifiable and replaceable.
 
-### Release assets (`libvlc-3.7.8-lgpl1`)
+### Release assets (`libvlc-3.7.8-lgpl2`)
 
 | Asset | Content |
 |---|---|
-| `vlc-84177b22-tvium-lgpl1.tar.xz` | VLC at `84177b22` with libvlcjni's 20 patches and our 3 VLC patches applied (`git archive` of commit `04a936cf549a2d9b078790ddaf76e1a1a23850a0`) — the tree that was compiled |
-| `vlc-84177b22-upstream.tar.xz` | VLC at `84177b22`, unpatched |
-| `libvlcjni-0c32e70a-tvium-lgpl1.tar.xz` | libvlcjni at `0c32e70a` with our 2 patches applied (`git archive` of commit `b49cd6e8571df1561c993778386d802b06c2c9a3`) — includes the Java sources compiled into the app and the patched `compile-libvlc.sh` |
+| `vlc-84177b22-tvium-lgpl2.tar.xz` | VLC at `84177b22` with libvlcjni's 20 patches and our 4 VLC patches (`vlc/0001`–`0003`, `host/0001`) applied (`git archive` of commit `4c732ce63004092c01885d89b0f1af21a83aab7e`) — the tree that was compiled |
+| `vlc-84177b22-upstream.tar.xz` | VLC at `84177b22`, unpatched (byte-identical to `git archive --prefix=vlc-84177b22/ 84177b22…`) |
+| `libvlcjni-0c32e70a-tvium-lgpl2.tar.xz` | libvlcjni at `0c32e70a` with our 2 patches applied (`git archive` of commit `b49cd6e8571df1561c993778386d802b06c2c9a3`) — includes the Java sources compiled into the app and the patched `compile-libvlc.sh` |
 | `libvlcjni-0c32e70a-upstream.tar.xz` | libvlcjni at `0c32e70a`, unpatched |
-| 58 contrib tarballs (`dav1d-1.5.4.tar.xz` … `zlib-1.3.2.tar.xz`) + `fluidlite-….githash` | every third-party source VLC's contrib system compiled for this build, byte-identical to the upstream releases (57 of them match the SHA-512 in VLC's `contrib/src/*/SHA512SUMS`; FluidLite is a git snapshot VLC's contrib system makes itself). VLC applies its own contrib patches from `contrib/src/<name>/` in the VLC tree above |
+| 58 contrib tarballs (`dav1d-1.5.4.tar.xz` … `zlib-1.3.2.tar.xz`) + `fluidlite-….githash` | every third-party source VLC's contrib system compiled for this build, byte-identical to the upstream releases and to the `-lgpl1` release (57 of them match the SHA-512 in VLC's `contrib/src/*/SHA512SUMS`; FluidLite is a git snapshot VLC's contrib system makes itself). VLC applies its own contrib patches from `contrib/src/<name>/` in the VLC tree above |
 | `ndk-28.2.13676358-cpufeatures.tar.xz` | `cpu-features.c`/`.h` (with their `NOTICE`, `README.md`) from the Android NDK 28.2.13676358 (`sources/android/cpufeatures`), which VLC's libvpx recipe copies into the libvpx tree (`contrib/src/vpx/rules.mak`); byte-identical to the copy that was compiled |
 | `vlc-extras-tools-build-tools.tar` | the build tools' tarballs (see above) |
 | `SHA256SUMS` | SHA-256 of every asset (also in [`libvlc/release-SHA256SUMS.txt`](libvlc/release-SHA256SUMS.txt)) |
@@ -106,7 +135,7 @@ git clone https://github.com/GiuseppeGiglio3k/tvium-libvlc-source
 cd tvium-libvlc-source
 export ANDROID_HOME=/path/to/android-sdk         # with ndk/28.2.13676358
 export WEBIPTV_LIBVLC_CACHE=$HOME/libvlc-build   # outside this checkout
-./libvlc/build.sh print-dir   # must end in …_9f00487f95/out (same recipe, same key)
+./libvlc/build.sh print-dir   # must end in …_beb2efcb7d/out (same recipe, same key)
 ./libvlc/build.sh android     # fetch, patch, build all ABIs, run the licence gate
 ./libvlc/build.sh info        # the source record (as libvlc/build-record/BUILD-INFO.txt)
 ```
@@ -114,11 +143,11 @@ export WEBIPTV_LIBVLC_CACHE=$HOME/libvlc-build   # outside this checkout
 `build.sh` fetches libvlcjni and VLC from `code.videolan.org` by commit hash and the contrib
 tarballs from their upstream sites. To build from the release assets instead (offline): put
 all contrib tarballs into `$WEBIPTV_LIBVLC_CACHE/<key>/src/tarballs/` before running it, or by
-hand: unpack `libvlcjni-0c32e70a-tvium-lgpl1.tar.xz`, unpack `vlc-84177b22-tvium-lgpl1.tar.xz`
+hand: unpack `libvlcjni-0c32e70a-tvium-lgpl2.tar.xz`, unpack `vlc-84177b22-tvium-lgpl2.tar.xz`
 as its subdirectory `vlc`, and run
 
 ```sh
-cd libvlcjni-0c32e70a-tvium-lgpl1
+cd libvlcjni-0c32e70a-tvium-lgpl2
 ANDROID_NDK=… ANDROID_SDK=… VLC_TARBALLS=/dir/with/the/contrib/tarballs \
   sh buildsystem/compile-libvlc.sh -a arm64-v8a --release --license l
 ```
@@ -127,30 +156,13 @@ The result lands in `libvlc/jni/libs/<abi>/`. `libvlc/gplscan.py` is the licence
 runs after every ABI (its reports: [`libvlc/build-record/GPLSCAN-<abi>.txt`](libvlc/build-record)).
 
 **Bit-for-bit:** the build is deterministic in its inputs, but a rebuild elsewhere is not
-expected to be byte-identical, for two known reasons:
-
-1. `libvlc.so` embeds VLC's `configure` command line (VLC's build information), and that
-   line contains the absolute build directory. Ours was a directory on
-   the build Mac; a rebuild in another directory differs in those strings.
-2. arm64-v8a and x86_64 were compiled in the same source tree earlier in the day, under two
-   earlier revisions of `0002-buildsystem-lgpl-only-recipe.patch` (cache keys `…_c12e658a11` and
-   `…_3885a88d0f`; their names appear in the embedded configure line). The differences to the
-   published patch are only these, neither of which reaches a 64-bit build:
-
-   ```diff
-   -    # TVium: minSdk 24, so 32-bit uses the same NDK (27-29) and API 21 as 64-bit.
-   +    # TVium: minSdk 24, so 32-bit uses the same NDK (27-29) as 64-bit, with
-   +    # API 24: below it, 32-bit bionic hides fseeko/ftello under
-   +    # _FILE_OFFSET_BITS=64 and contribs such as FLAC no longer build.
-   ...
-   -    ANDROID_API=21                (in the 32-bit branch only)
-   +    ANDROID_API=24
-   ...
-   +    i420_rgb_mmx                  (module blacklist; the module exists on 32/64-bit x86 only,
-                                       and was already in the revision x86_64 was built with)
-   ```
-
-   The VLC tree, the contribs and every other line of the recipe were the same.
+expected to be byte-identical: `libvlc.so` embeds VLC's `configure` command line (VLC's build
+information), and that line contains the absolute build directory. Ours was a directory on the
+build Mac; a rebuild in another directory differs in those strings. All three ABIs of
+`-lgpl2` were built from scratch in one fresh tree with exactly the published recipe. (The
+superseded `-lgpl1` had arm64-v8a and x86_64 compiled under two earlier revisions of
+`0002-buildsystem-lgpl-only-recipe.patch` that differed only in the 32-bit branch and the
+x86-only `i420_rgb_mmx` blacklist entry; see the history of this file.)
 
 We have not verified a byte-identical rebuild on a second machine; the source above is
 nevertheless exactly what was compiled.
@@ -187,28 +199,35 @@ anyway.
 
 ## 2. FFmpeg 8.1.3 (audio decoders)
 
-`libavcodec.so`, `libavutil.so`, `libswresample.so`: **unmodified** FFmpeg 8.1.3
+`libavcodec.so`, `libavutil.so`, `libswresample.so`: FFmpeg 8.1.3
 (`ffmpeg-8.1.3.tar.xz`, SHA-256 `7138d28c96d9d3e3af4ee3d8cad72741f8ffb40da90c1112235dea3ecd3178a3`,
-as on ffmpeg.org), configured LGPL-only (no `--enable-gpl`, no `--enable-nonfree`) with only the
+as on ffmpeg.org) **with FFmpeg's own upstream commits `2f2d6f21eb19` and `6fa44faf5d61` applied**
+(the licence change of three aarch64 files described above; comments only, nothing else changed),
+configured LGPL-only (no `--enable-gpl`, no `--enable-nonfree`) with only the
 decoders ac3, eac3, dca, truehd, mlp, mp3, built as shared libraries for arm64-v8a,
 armeabi-v7a and x86_64 with NDK 28.2.13676358, API 24. Media3's JNI bridge
 `libffmpegJNI.so` (Apache-2.0, `ffmpeg_jni.cc` of androidx/media 1.11.1) links them dynamically.
 
 - Notices: [`ffmpeg/THIRD-PARTY-NOTICES.txt`](ffmpeg/THIRD-PARTY-NOTICES.txt) (FFmpeg's `LICENSE.md`, the IJG
   credit, and the MIT/BSD/IJG headers of the compiled files; the same text the app shows).
-- Recipe: [`ffmpeg/build.sh`](ffmpeg/build.sh), [`ffmpeg/jni/CMakeLists.txt`](ffmpeg/jni/CMakeLists.txt)
-  (same recipe as the app's, versions written in; `build.sh print-dir` ends in
-  `media3-1.11.1_ffmpeg-8.1.3_ndk-28.2.13676358_api24_1ca1860724/out`), and the build's record
-  with the exact `configure` line per ABI: [`ffmpeg/build-record/BUILD-INFO.txt`](ffmpeg/build-record/BUILD-INFO.txt).
-- Release [`ffmpeg-8.1.3-tvium1`](../../releases/tag/ffmpeg-8.1.3-tvium1): `ffmpeg-8.1.3.tar.xz`,
-  `media3-decoder_ffmpeg-1.11.1-tvium1.tar.xz` (Media3's decoder_ffmpeg files as downloaded,
-  and as built: `FfmpegLibrary.java` without one Checker Framework annotation), `SHA256SUMS`.
+- Recipe: [`ffmpeg/build.sh`](ffmpeg/build.sh), [`ffmpeg/jni/CMakeLists.txt`](ffmpeg/jni/CMakeLists.txt),
+  [`ffmpeg/patches/`](ffmpeg/patches) (same recipe as the app's, versions written in; `build.sh print-dir` ends in
+  `media3-1.11.1_ffmpeg-8.1.3_ndk-28.2.13676358_api24_8ee172b2d5/out`; it needs `libvlc/gplscan.py` next to it for
+  its licence gate), and the build's record with the patches (SHA-256) and the exact `configure` line per ABI:
+  [`ffmpeg/build-record/BUILD-INFO.txt`](ffmpeg/build-record/BUILD-INFO.txt), licence scans
+  `ffmpeg/build-record/GPLSCAN-<abi>.txt`.
+- Release [`ffmpeg-8.1.3-tvium2`](../../releases/tag/ffmpeg-8.1.3-tvium2): `ffmpeg-8.1.3.tar.xz` (upstream,
+  unmodified), the two upstream patches (`0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch`,
+  `0002-aarch64-Relicense-AC-3-NEON-code.patch`), `ffmpeg-8.1.3-tvium2-as-built.tar.xz` (the tree that was
+  compiled = tarball + the two patches), `media3-decoder_ffmpeg-1.11.1-tvium2.tar.xz` (Media3's decoder_ffmpeg files
+  as downloaded, and as built: `FfmpegLibrary.java` without one Checker Framework annotation), `SHA256SUMS`.
+  `ffmpeg-8.1.3-tvium1` (built without the two patches) is superseded.
 
 | ABI | `libavcodec.so` | `libavutil.so` | `libswresample.so` |
 |---|---|---|---|
-| arm64-v8a | `b0ead42fd12b3fb8d1a66b80220d24682e2c6fa2bdc8eb33fb6ca10fdeac44ba` | `c7c57e7697f2c9c46dcb619fa414119f3938f361101c89c9e40de5adc01f3ce4` | `2570c56edae457480d9626fbca33dd4ed03b94160043a52483c65931f81cf4bd` |
-| x86_64 | `fe092feb2824db74119e1bc92bd5a28dc516c181f2847b787594a90deeee3d8f` | `7c93d1cbe9e2f6d540c1b5dd5498542e564eea88d8a958a00571c6ce0ccdbc99` | `4cf99f3b37e1518c360b49c8e63ef19c56719b054afa0d3d2feddbe90e3f90b3` |
-| armeabi-v7a | `b5166f88bdcd124db7423d5b6783ccd320f1d513480c61e09d2cfd62f85c2eb9` | `32576e45c42ea975042561a2fdd48974c9e977ac75c7d4a8523829af2f86a1b9` | `9bfea91738fd4da1528b94ff56fd6b15b1636ea2c57551d233add60c86e645ee` |
+| arm64-v8a | `88b3529771dd1037d9667a153b62e5974a305eec0cd85cd5f4014d68fd2b3755` | `1cf177739e781dd18020bb5aa64ed5bdca72234db0992e7571c2df7692c64b89` | `40af0571b0b55dac2e6766623c1afd5cd41d10df1ee170eda58910c5c41d059b` |
+| x86_64 | `5ddecc0fc31792ae4e301c6fc86e81c87063fbfe52fc479cfde18335b0efa2df` | `21062f93a6a85b712d07e816b2bef3e628ca20827b7b7bbd0818302391917aca` | `f35bd3680e3396c9d48421f7488bbaa7d6026fc29548334bd32ffd0a1ef6c5d7` |
+| armeabi-v7a | `69221e485c8035dab4c253d25602536f2bd624744f83496d93a13ec9142d50c3` | `907e4ffb4cfa4e53c9db9c3f9325d15d1033a1b5f0a63a58525c5ea31206135e` | `fe9f894cbd8aaaf2dda7eaf07c793b808c94ee946f1ae094a335cacebcf4a981` |
 
 Replacing them works as for libVLC above (they are loaded by `libffmpegJNI.so` through
 `NEEDED` entries; keep the sonames and the FFmpeg 8.1 ABI).
@@ -221,7 +240,7 @@ Replacing them works as for libVLC above (they are loaded by `libffmpegJNI.so` t
   makes the combination LGPL-3.0-or-later. FreeType is used under the FreeType License (FTL)
   ("Portions of this software are copyright © 2026 The FreeType Project (www.freetype.org).
   All rights reserved.").
-- **FFmpeg: LGPL-2.1-or-later.**
+- **FFmpeg: LGPL-2.1-or-later** (including the three aarch64 files, since FFmpeg `2f2d6f21eb19` and `6fa44faf5d61`).
 - Texts: [`LICENSES/LGPL-3.0.txt`](LICENSES/LGPL-3.0.txt), [`LICENSES/GPL-3.0.txt`](LICENSES/GPL-3.0.txt)
   (the LGPL 3.0 is a set of additional permissions on top of it), [`LICENSES/LGPL-2.1.txt`](LICENSES/LGPL-2.1.txt),
   [`LICENSES/Apache-2.0.txt`](LICENSES/Apache-2.0.txt) (Media3, libc++).

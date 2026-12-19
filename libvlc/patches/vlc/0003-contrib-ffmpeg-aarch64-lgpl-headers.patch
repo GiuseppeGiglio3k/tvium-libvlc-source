@@ -1,0 +1,177 @@
+From 012142325542684786857aaa6dbc6e0c4d47172b Mon Sep 17 00:00:00 2001
+From: TVium Android build <dev@tvium.app>
+Date: Sat, 19 Dec 2026 18:00:00 +0100
+Subject: [PATCH] contrib: ffmpeg: aarch64 CRC and AC-3 NEON files under the
+ LGPL
+
+FFmpeg 8.1.2 ships libavutil/aarch64/crc.S, libavcodec/aarch64/ac3dsp_neon.S
+and libavcodec/aarch64/ac3dsp_init_aarch64.c with a GPL-2+ header. Upstream
+relicensed them to LGPL 2.1+ on 07.12.2026 (by their authors: the CRC
+header was a copy-paste mistake; the AC-3 NEON code derives from earlier
+LGPL code):
+  2f2d6f21eb194ff127344c3b0d038f5069182cfa avutil/aarch64/crc: relicense to LGPL 2.1
+  6fa44faf5d61db3d4bedbf951adcd70cb7f5d0a4 aarch64: Relicense AC-3 NEON code
+Apply both commits, unchanged, to the contrib FFmpeg. Comments only; the
+compiled code is the same.
+---
+ ...il-aarch64-crc-relicense-to-LGPL-2.1.patch | 43 ++++++++++
+ ...002-aarch64-Relicense-AC-3-NEON-code.patch | 81 +++++++++++++++++++
+ contrib/src/ffmpeg/rules.mak                  |  4 +
+ 3 files changed, 128 insertions(+)
+ create mode 100644 contrib/src/ffmpeg/0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch
+ create mode 100644 contrib/src/ffmpeg/0002-aarch64-Relicense-AC-3-NEON-code.patch
+
+diff --git a/contrib/src/ffmpeg/0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch b/contrib/src/ffmpeg/0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch
+new file mode 100644
+index 0000000..8ca52a4
+--- /dev/null
++++ b/contrib/src/ffmpeg/0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch
+@@ -0,0 +1,43 @@
++From 2f2d6f21eb194ff127344c3b0d038f5069182cfa Mon Sep 17 00:00:00 2001
++From: Zhao Zhili <quinkblack@foxmail.com>
++Date: Mon, 7 Dec 2026 19:10:34 +0800
++Subject: [PATCH] avutil/aarch64/crc: relicense to LGPL 2.1
++
++The file was added with a GPL header due to my copy-paste mistake.
++---
++ libavutil/aarch64/crc.S | 18 +++++++++---------
++ 1 file changed, 9 insertions(+), 9 deletions(-)
++
++diff --git a/libavutil/aarch64/crc.S b/libavutil/aarch64/crc.S
++index 1dc02c7d86a1c..bc505c649196e 100644
++--- a/libavutil/aarch64/crc.S
+++++ b/libavutil/aarch64/crc.S
++@@ -4,19 +4,19 @@
++  *
++  * This file is part of FFmpeg.
++  *
++- * FFmpeg is free software; you can redistribute it and/or modify
++- * it under the terms of the GNU General Public License as published by
++- * the Free Software Foundation; either version 2 of the License, or
++- * (at your option) any later version.
+++ * FFmpeg is free software; you can redistribute it and/or
+++ * modify it under the terms of the GNU Lesser General Public
+++ * License as published by the Free Software Foundation; either
+++ * version 2.1 of the License, or (at your option) any later version.
++  *
++  * FFmpeg is distributed in the hope that it will be useful,
++  * but WITHOUT ANY WARRANTY; without even the implied warranty of
++- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
++- * GNU General Public License for more details.
+++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+++ * Lesser General Public License for more details.
++  *
++- * You should have received a copy of the GNU General Public License along
++- * with FFmpeg; if not, write to the Free Software Foundation, Inc.,
++- * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+++ * You should have received a copy of the GNU Lesser General Public
+++ * License along with FFmpeg; if not, write to the Free Software
+++ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++  */
++ 
++ #include "asm.S"
+diff --git a/contrib/src/ffmpeg/0002-aarch64-Relicense-AC-3-NEON-code.patch b/contrib/src/ffmpeg/0002-aarch64-Relicense-AC-3-NEON-code.patch
+new file mode 100644
+index 0000000..24d4d4c
+--- /dev/null
++++ b/contrib/src/ffmpeg/0002-aarch64-Relicense-AC-3-NEON-code.patch
+@@ -0,0 +1,81 @@
++From 6fa44faf5d61db3d4bedbf951adcd70cb7f5d0a4 Mon Sep 17 00:00:00 2001
++From: Geoff Hill <geoff@geoffhill.org>
++Date: Mon, 7 Dec 2026 12:04:45 -0800
++Subject: [PATCH] aarch64: Relicense AC-3 NEON code
++
++My previous commit b69486ea18ed added 2 new files using GPL headers. The
++NEON code was derived from an earlier LGPL version. These new files should
++have used LGPL to match the rest of the AC-3 codec.
++
++Signed-off-by: Geoff Hill <geoff@geoffhill.org>
++---
++ libavcodec/aarch64/ac3dsp_init_aarch64.c | 18 +++++++++---------
++ libavcodec/aarch64/ac3dsp_neon.S         | 18 +++++++++---------
++ 2 files changed, 18 insertions(+), 18 deletions(-)
++
++diff --git a/libavcodec/aarch64/ac3dsp_init_aarch64.c b/libavcodec/aarch64/ac3dsp_init_aarch64.c
++index 8edfe911ac344..f8f41c68e9151 100644
++--- a/libavcodec/aarch64/ac3dsp_init_aarch64.c
+++++ b/libavcodec/aarch64/ac3dsp_init_aarch64.c
++@@ -3,19 +3,19 @@
++  *
++  * This file is part of FFmpeg.
++  *
++- * FFmpeg is free software; you can redistribute it and/or modify
++- * it under the terms of the GNU General Public License as published by
++- * the Free Software Foundation; either version 2 of the License, or
++- * (at your option) any later version.
+++ * FFmpeg is free software; you can redistribute it and/or
+++ * modify it under the terms of the GNU Lesser General Public
+++ * License as published by the Free Software Foundation; either
+++ * version 2.1 of the License, or (at your option) any later version.
++  *
++  * FFmpeg is distributed in the hope that it will be useful,
++  * but WITHOUT ANY WARRANTY; without even the implied warranty of
++- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
++- * GNU General Public License for more details.
+++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+++ * Lesser General Public License for more details.
++  *
++- * You should have received a copy of the GNU General Public License along
++- * with FFmpeg; if not, write to the Free Software Foundation, Inc.,
++- * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+++ * You should have received a copy of the GNU Lesser General Public
+++ * License along with FFmpeg; if not, write to the Free Software
+++ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++  */
++ 
++ #include <stdint.h>
++diff --git a/libavcodec/aarch64/ac3dsp_neon.S b/libavcodec/aarch64/ac3dsp_neon.S
++index c28e2082a9aff..c40be2dd1df80 100644
++--- a/libavcodec/aarch64/ac3dsp_neon.S
+++++ b/libavcodec/aarch64/ac3dsp_neon.S
++@@ -4,19 +4,19 @@
++  *
++  * This file is part of FFmpeg.
++  *
++- * FFmpeg is free software; you can redistribute it and/or modify
++- * it under the terms of the GNU General Public License as published by
++- * the Free Software Foundation; either version 2 of the License, or
++- * (at your option) any later version.
+++ * FFmpeg is free software; you can redistribute it and/or
+++ * modify it under the terms of the GNU Lesser General Public
+++ * License as published by the Free Software Foundation; either
+++ * version 2.1 of the License, or (at your option) any later version.
++  *
++  * FFmpeg is distributed in the hope that it will be useful,
++  * but WITHOUT ANY WARRANTY; without even the implied warranty of
++- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
++- * GNU General Public License for more details.
+++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+++ * Lesser General Public License for more details.
++  *
++- * You should have received a copy of the GNU General Public License along
++- * with FFmpeg; if not, write to the Free Software Foundation, Inc.,
++- * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+++ * You should have received a copy of the GNU Lesser General Public
+++ * License along with FFmpeg; if not, write to the Free Software
+++ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++  */
++ 
++ #include "libavutil/aarch64/asm.S"
+diff --git a/contrib/src/ffmpeg/rules.mak b/contrib/src/ffmpeg/rules.mak
+index e4b5595..2a0d13d 100644
+--- a/contrib/src/ffmpeg/rules.mak
++++ b/contrib/src/ffmpeg/rules.mak
+@@ -260,6 +260,10 @@ ifdef USE_FFMPEG
+ 	$(APPLY) $(SRC)/ffmpeg/0001-bring-back-XP-support.patch
+ 	$(APPLY) $(SRC)/ffmpeg/0011-avcodec-videotoolboxenc-disable-calls-on-unsupported.patch
+ 	$(APPLY) $(SRC)/ffmpeg/avcodec-fix-compilation-visionos.patch
++	# upstream FFmpeg 2f2d6f21eb19 and 6fa44faf5d61 (07.12.2026): the aarch64 CRC
++	# and AC-3 NEON files were added with a GPL header by mistake; relicensed to LGPL 2.1+
++	$(APPLY) $(SRC)/ffmpeg/0001-avutil-aarch64-crc-relicense-to-LGPL-2.1.patch
++	$(APPLY) $(SRC)/ffmpeg/0002-aarch64-Relicense-AC-3-NEON-code.patch
+ endif
+ ifdef USE_LIBAV
+ 	$(APPLY) $(SRC)/ffmpeg/libav_gsm.patch
+-- 
+2.53.0
+

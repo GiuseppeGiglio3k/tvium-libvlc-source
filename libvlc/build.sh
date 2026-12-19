@@ -13,7 +13,8 @@
 #   * contribs in licence mode `l` (bootstrap --disable-gpl: "Lesser GPL version 3,
 #     with advertisement clauses") — GnuTLS/Nettle/GMP stay (HTTPS), under LGPLv3+;
 #   * our patches (patches/, LGPL): FFmpeg's LGPL yadif instead of VLC's GPL copy
-#     (yadif2x stays bit-identical), RendererDiscoverer (GPL) removed from
+#     (yadif2x stays bit-identical), FFmpeg's upstream relicensing of its aarch64
+#     crc.S / ac3dsp_* (GPL-2+ → LGPL-2.1+) in the contrib, RendererDiscoverer (GPL) removed from
 #     libvlcjni, and the LGPL-only recipe for compile-libvlc.sh (no Lua, zvbi, x264,
 #     postproc, DVD; GPL modules off the static module list; ARMv7 on the same NDK);
 #   * for ABIs arm64-v8a, x86_64, armeabi-v7a (the app's abiFilters); NDK from
@@ -41,7 +42,7 @@ REPO_ROOT="$(cd "$HERE/.." && pwd)"
 
 # ---- pinned inputs --------------------------------------------------------
 LIBVLC_AAR_VERSION="3.7.8"     # the libvlc-all release this reproduces (vlc-android tag libvlc-3.7.8, 2ddfc41b)
-OUR_VERSION="${LIBVLC_AAR_VERSION}-lgpl1"
+OUR_VERSION="${LIBVLC_AAR_VERSION}-lgpl2"   # lgpl2: FFmpeg aarch64 files under the LGPL (patches/vlc/0003)
 LIBVLCJNI_URL="https://code.videolan.org/videolan/libvlcjni.git"
 LIBVLCJNI_BRANCH="libvlcjni-3.x"
 LIBVLCJNI_HASH="0c32e70aff29b01a67f5c734f9f7fd72070bbe7b"
@@ -208,8 +209,13 @@ scan_abi() { # abi → runs gplscan.py, writes $DIR/stage-abi/<abi>/GPLSCAN.txt
   local bdir="$VLC_SRC/build-android-$t" cdir="$VLC_SRC/contrib/contrib-android-$t"
   local libs="$DIR/stage-abi/$abi"
   contrib_packages "$t" > "$libs/contribs.txt"
-  LLVM_AR="$TC/llvm-ar" python3 -I "$HERE/gplscan.py" "$VLC_SRC" "$bdir" "$bdir/install/lib/vlc/plugins" \
-      "$JNI_SRC/libvlc" "$libs/libvlc.so" "$cdir/config.mak" "$libs/contribs.txt" "$libs/GPLSCAN.txt" >&2 \
+  # The contrib archives too (sources + headers of every linked object): FFmpeg's aarch64 crc.S/ac3dsp_*
+  # carried a GPL header until upstream relicensed them (patches/vlc/0003) and the VLC-only scan missed them.
+  local ninja="$VLC_SRC/extras/tools/build/bin/ninja"; [[ -x "$ninja" ]] || ninja="$(command -v ninja || true)"
+  LLVM_AR="$TC/llvm-ar" LLVM_NM="$TC/llvm-nm" NINJA="$ninja" \
+  python3 -I "$HERE/gplscan.py" "$VLC_SRC" "$bdir" "$bdir/install/lib/vlc/plugins" \
+      "$JNI_SRC/libvlc" "$libs/libvlc.so" "$cdir/config.mak" "$libs/contribs.txt" "$libs/GPLSCAN.txt" \
+      "$cdir" "$VLC_SRC/contrib/$t/lib" >&2 \
     || die "$abi: licence gate failed (see $libs/GPLSCAN.txt)"
 }
 
@@ -361,5 +367,5 @@ case "${1:-}" in
   verify)    cmd_verify ;;
   print-dir) echo "$OUT" ;;
   info)      write_info /dev/stdout ;;
-  *) sed -n '2,39p' "$0"; exit 2 ;;
+  *) sed -n '2,37p' "$0"; exit 2 ;;
 esac
