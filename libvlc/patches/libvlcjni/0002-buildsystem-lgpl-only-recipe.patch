@@ -1,0 +1,128 @@
+From 57c1f8bc05237d6f570fe63254190deb8480b087 Mon Sep 17 00:00:00 2001
+From: TVium Android build <dev@tvium.app>
+Date: Sat, 19 Dec 2026 11:32:29 +0100
+Subject: [PATCH] buildsystem: LGPL-only recipe for TVium
+
+Disable Lua, zvbi, x264/x26410b, postproc and the DVD libraries in the
+contribs and in VLC's configure, and keep every module with a GPL header
+off the static module list (on x86 also i420_rgb_mmx, whose
+i420_rgb_mmx.h is GPL; i420_rgb_sse2 stays). Never build the gettext
+contrib (it brings libtextstyle, GPL-3+; VLC is configured with
+--disable-nls anyway). Build 32-bit ARM with the same NDK (27-29) as the
+64-bit ABIs, at API 24 (TVium's minSdk; below it 32-bit bionic hides
+fseeko/ftello with _FILE_OFFSET_BITS=64). Use together with --license l
+(contrib bootstrap --disable-gpl).
+---
+ buildsystem/compile-libvlc.sh | 57 +++++++++++++++++++++++++++--------
+ 1 file changed, 44 insertions(+), 13 deletions(-)
+
+diff --git a/buildsystem/compile-libvlc.sh b/buildsystem/compile-libvlc.sh
+index b67c1e6..53d07a3 100755
+--- a/buildsystem/compile-libvlc.sh
++++ b/buildsystem/compile-libvlc.sh
+@@ -122,11 +122,14 @@ if [ "${HAVE_64}" = 1 ]; then
+     fi
+     ANDROID_API=21
+ else
+-    if [ "$REL" != 21 ]; then
+-        echo "NDK v21 needed for 32-bit, got $REL cf. https://developer.android.com/ndk/downloads/"
++    # TVium: minSdk 24, so 32-bit uses the same NDK (27-29) as 64-bit, with
++    # API 24: below it, 32-bit bionic hides fseeko/ftello under
++    # _FILE_OFFSET_BITS=64 and contribs such as FLAC no longer build.
++    if [ "$REL" != 27 ] && [ "$REL" != 28 ] && [ "$REL" != 29 ]; then
++        echo "NDK v27-29 needed, got $REL"
+         exit 1
+     fi
+-    ANDROID_API=17
++    ANDROID_API=24
+ fi
+ 
+ ############
+@@ -293,10 +296,16 @@ VLC_CONTRIB_ARGS="\
+     --disable-dca \
+     --disable-goom \
+     --disable-chromaprint \
+-    --enable-lua \
++    --disable-lua \
+     --disable-sdl \
+     --disable-SDL_image \
+-    --enable-zvbi \
++    --disable-zvbi \
++    --disable-x264 \
++    --disable-x26410b \
++    --disable-postproc \
++    --disable-dvdcss \
++    --disable-dvdread \
++    --disable-dvdnav \
+     --disable-kate \
+     --disable-caca \
+     --disable-mpcdec \
+@@ -351,7 +360,7 @@ VLC_CONFIGURE_ARGS="\
+     --disable-update-check \
+     --disable-vlm \
+     --disable-dbus \
+-    --enable-lua \
++    --disable-lua \
+     --disable-vcd \
+     --disable-v4l2 \
+     --enable-bluray \
+@@ -367,7 +376,12 @@ VLC_CONFIGURE_ARGS="\
+     --enable-mpg123 \
+     --disable-dca \
+     --disable-sdl-image \
+-    --enable-zvbi \
++    --disable-zvbi \
++    --disable-x264 \
++    --disable-x26410b \
++    --disable-postproc \
++    --disable-dvdread \
++    --disable-dvdnav \
+     --disable-fluidsynth \
+     --enable-fluidlite \
+     --disable-jack \
+@@ -449,6 +463,26 @@ VLC_MODULE_BLACKLIST="
+     aout_file
+     yuv
+     .dummy
++    dummy
++    dolby_surround_decoder
++    headphone_channel_mixer
++    mono
++    hqdn3d
++    rotate
++    stream_out_rtp
++    vod_rtsp
++    file_logger
++    syslog
++    x264
++    x26410b
++    x262
++    x265
++    postproc
++    zvbi
++    lua
++    dvdnav
++    dvdread
++    i420_rgb_mmx
+ "
+ 
+ ###########################
+@@ -494,12 +528,9 @@ mkdir -p $VLC_CONTRIB_DIR/lib/pkgconfig
+ # before ">> config.make" when switching to VLC 4.0
+ rm -f $VLC_CONTRIB_DIR/config.mak
+ 
+-# gettext
+-if which autopoint >/dev/null; then
+-    VLC_CONTRIB_ARGS="$VLC_CONTRIB_ARGS --enable-gettext"
+-else
+-    VLC_CONTRIB_ARGS="$VLC_CONTRIB_ARGS --disable-gettext"
+-fi
++# gettext: never (TVium) — the contrib also builds libtextstyle (GPL-3+), and
++# VLC is configured with --disable-nls, so libintl is not needed either.
++VLC_CONTRIB_ARGS="$VLC_CONTRIB_ARGS --disable-gettext"
+ 
+ case $AVLC_CONTRIB_LICENSE in
+     l)
+-- 
+2.53.0
+

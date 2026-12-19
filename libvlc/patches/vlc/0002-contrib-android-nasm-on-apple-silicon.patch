@@ -1,0 +1,32 @@
+From 4e41019974881b4500a4dacbdd8ea3dc4605f65b Mon Sep 17 00:00:00 2001
+From: TVium Android build <dev@tvium.app>
+Date: Sat, 19 Dec 2026 12:38:58 +0100
+Subject: [PATCH] contrib: android: use nasm on Apple-silicon hosts
+
+The NDK's CMake toolchain sets CMAKE_ASM_NASM_COMPILER to its own yasm
+for x86 and x86_64. That yasm is an x86_64-only binary; on an arm64 Mac
+without Rosetta it cannot run (aom fails). Use nasm from extras/tools
+there. Build plumbing only; the shipped code is unchanged.
+---
+ contrib/src/main.mak | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+diff --git a/contrib/src/main.mak b/contrib/src/main.mak
+index 01041fe..f4279a7 100644
+--- a/contrib/src/main.mak
++++ b/contrib/src/main.mak
+@@ -721,6 +721,11 @@ ifdef HAVE_ANDROID
+ 	echo "set(ANDROID_ABI $(ANDROID_ABI))" >> $@
+ 	echo "set(ANDROID_PLATFORM $(ANDROID_API))" >> $@
+ 	echo "include($(ANDROID_NDK)/build/cmake/android.toolchain.cmake)" >> $@
++# The NDK picks its own yasm for x86 targets; that binary is x86_64-only and
++# cannot run on an Apple-silicon host without Rosetta. Use nasm (extras/tools) there.
++	echo "if(CMAKE_HOST_APPLE AND CMAKE_HOST_SYSTEM_PROCESSOR MATCHES \"arm64\")" >> $@
++	echo "  set(CMAKE_ASM_NASM_COMPILER nasm)" >> $@
++	echo "endif()" >> $@
+ endif
+ endif
+ 	echo "set(CMAKE_C_COMPILER $(CC))" >> $@
+-- 
+2.53.0
+

@@ -1,0 +1,41 @@
+plugins linked: 254
+VLC files checked: 1091 {'lgpl': 1057, 'none': 32, 'bison-exception': 2}
+markers: x264 encoder banner=0, libdvdcss=0, Lua module=0, zvbi module=0, headphone module=0, dolby surround module=0, postproc module=0, GPL module licence tag=0, FFmpeg GPL build=0
+'GNU General Public License' anywhere in libvlc.so: 7
+  1x VLC core --version text (src/config/help.c, LGPL-2.1+; describes the VLC program)
+  6x libgpg-error gpgrt_argparse --version templates (argparse.c, LGPL-2.1+)
+contribs: aom ass bluray cddb dav1d dvbpsi ebml ffmpeg flac fluidlite fontconfig freetype2 fribidi gcrypt gme gmp gnutls gpg-error gsm harfbuzz iconv jpeg lame libarchive libdsm libplacebo librist libtasn1 libxml2 live555 luac matroska microdns modplug mpg123 mysofa nettle nfs ogg openjpeg opus png protobuf shout smb2 soxr spatialaudio speex speexdsp ssh2 taglib theora twolame upnp utfcpp vorbis vpx zlib
+  header none: build-android-arm-linux-androideabi/compat/dummy.c
+  header none: build-android-arm-linux-androideabi/config.h
+  header bison-exception: build-android-arm-linux-androideabi/modules/codec/webvtt/CSSGrammar.c
+  header bison-exception: build-android-arm-linux-androideabi/modules/codec/webvtt/CSSGrammar.h
+  header none: build-android-arm-linux-androideabi/modules/codec/webvtt/CSSLexer.c
+  header none: build-android-arm-linux-androideabi/modules/stream_out/chromecast/3.4/cast_channel.pb.cc
+  header none: build-android-arm-linux-androideabi/modules/stream_out/chromecast/3.4/cast_channel.pb.h
+  header none: build-android-arm-linux-androideabi/src/fourcc_tables.h
+  header none: modules/audio_filter/spatializer/allpass.cpp
+  header none: modules/audio_filter/spatializer/allpass.hpp
+  header none: modules/audio_filter/spatializer/comb.cpp
+  header none: modules/audio_filter/spatializer/comb.hpp
+  header none: modules/audio_filter/spatializer/denormals.c
+  header none: modules/audio_filter/spatializer/denormals.h
+  header none: modules/audio_filter/spatializer/revmodel.cpp
+  header none: modules/audio_filter/spatializer/revmodel.hpp
+  header none: modules/audio_filter/spatializer/tuning.h
+  header none: modules/codec/omxil/OMX_Audio.h
+  header none: modules/codec/omxil/OMX_Broadcom.h
+  header none: modules/codec/omxil/OMX_Component.h
+  header none: modules/codec/omxil/OMX_Core.h
+  header none: modules/codec/omxil/OMX_IVCommon.h
+  header none: modules/codec/omxil/OMX_Image.h
+  header none: modules/codec/omxil/OMX_Index.h
+  header none: modules/codec/omxil/OMX_Other.h
+  header none: modules/codec/omxil/OMX_Types.h
+  header none: modules/codec/omxil/OMX_Video.h
+  header none: modules/codec/omxil/qcom.h
+  header none: modules/codec/opus_header.c
+  header none: modules/codec/opus_header.h
+  header none: modules/misc/webservices/json.c
+  header none: modules/misc/webservices/json.h
+  header none: modules/stream_out/transcode/transcode.h
+  header none: src/revision.c

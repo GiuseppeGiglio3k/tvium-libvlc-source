@@ -1,0 +1,102 @@
+TVium Android — libVLC without GPL code (tools/libvlc/build.sh)
+key: libvlc-3.7.8-lgpl1_jni-0c32e70a_vlc-84177b22_ndk-28.2.13676358_9f00487f95
+version: 3.7.8-lgpl1 (reproduces org.videolan.android:libvlc-all:3.7.8 minus its GPL parts)
+licence: libvlc.so as a whole LGPL-3.0-or-later (VLC/libvlcjni LGPL-2.1-or-later; GnuTLS LGPL-2.1+;
+         Nettle and GMP under LGPL-3.0+ — the contrib mode 'l': Lesser GPL version 3, with advertisement clauses)
+libvlcjni: https://code.videolan.org/videolan/libvlcjni.git @ 0c32e70aff29b01a67f5c734f9f7fd72070bbe7b (branch libvlcjni-3.x)
+VLC:       https://code.videolan.org/videolan/vlc.git @ 84177b2273abc5c4300234e6e18b55a4d2dd5a03 (branch 3.0.x)
+NDK 28.2.13676358, API 21 (64-bit) / 24 (armeabi-v7a), ABIs arm64-v8a x86_64 armeabi-v7a, max-page-size 16384, release, c++_shared
+build: (cd libvlcjni && sh buildsystem/compile-libvlc.sh -a <abi> --release --license l)
+patches applied to VLC (libvlcjni/libvlc/patches, upstream):
+  0001-compat-Workaround-sendmsg-bug-on-android.patch sha256 cf2a63c512fa53f78240409d0dc50cc3f850bb92a589b8c0b0242ffcdd75e234
+  0002-libvlc-events-Add-callbacks-for-record.patch sha256 cb7fad223cc8fa7905ef434b171312480367fe4116f19fb05bffa8528a8fd317
+  0003-network-tls-Handle-errors-from-older-kernels.patch sha256 82f979d94d624a28fdaac3142b90b0b55e53834f8e4c73bfae204c93dc8252ab
+  0004-access_output-file-Add-error-dialog-for-write-open.patch sha256 4b93eb77727ee7bfbc8ab95c0e6cf75ccafb0464ba7e33dcecd1a891592f2fd1
+  0005-libvlc-media_player-Add-record-method.patch sha256 16577299ef16caabd12b00a555d5705ebbcac07162199ef91330c389ff2b7ad3
+  0006-input-es_out-set-video-exclusive.patch sha256 1f8d85c65902a46f567614680fd2d76bd6eeb7d182b3b7bdee63d84b66194748
+  0007-stream_ReadLine-increase-line-length-limit.patch sha256 382da6c7c2ff65fc62e3bcd4952a22e21f4a02bb718d275dafebfef8533b057b
+  0008-input-Extract-attachment-also-when-preparsing.patch sha256 1e496ed06695c30c0e796beed1643ddc94e0a82591e2b1d68fd94f27b61ec8bf
+  0009-input-display-discoverer-preparsers-logs.patch sha256 d3ff3d938acf0e36356fa494d6f70471f0fe228c3485b69c6575225e793bde3f
+  0010-media_player-backport-fast-seek-argument.patch sha256 42a28ea29a2f69b2a1f9940f2d495133ae4e5429478b2ba597e395678600e0b9
+  0011-audiotrack-rework-DynamicsProcessing-stop.patch sha256 006cbeb6b0ccfb696cece2db5360aac1451ebf6963ebfa570f961a92337b3ba9
+  0012-freetype-android-process-formatted-text-nodes.patch sha256 12bf4763413f9fe64ec9ce7aa95e0681af3e1ef6c209ed8c19f99fd831b6395b
+  0013-keystore-use-the-system-keystore-from-the-first-try.patch sha256 2617e98d0f0a517336a576c7cca34083e8d39a240e6200b539980788fd41c308
+  0014-keystore-return-false-when-interrupted.patch sha256 806bdcdbe9426dbd808db358b49588451afaccb228f1094fcaa0c7a751f8053a
+  0015-modules-access-handle-vlc_credential_get-interruptio.patch sha256 066d1d4927d4788a13d0a51811a421e24e62cf64bfa5049b6eee0c5f8bbcde24
+  0016-access-add-a-cache-helper.patch sha256 df1d895992885753a2e97b44b2ee48d0a4956cfc86d5deaaea355d59c08d37d7
+  0017-dsm-use-the-cache-helper.patch sha256 ac14a6ab0470f4c0648a7e0c33a3cd7ba8bd61d8dc62c782494781d18a973dbe
+  0018-smb2-use-the-cache-helper.patch sha256 32e5831561db0ec0d55b2b6f741693a1b095a64021a8166cdf90edac2d181ee1
+  0019-upnp-android-implement-net-intf-priority.patch sha256 5974d9b12b7d16ea742b1d0143ce687f13d39c69e84c5fadb624d65e6476f8fd
+  0020-upnp-add-and-use-a-callback-listener-interface.patch sha256 fa738e023d4f7054c9e844dd3e6b42cf5cf475dfd83e77204793c0324d45f6b2
+patches by TVium (tools/libvlc/patches, LGPL):
+  vlc/0001-deinterlace-yadif-lgpl.patch sha256 1f22450296474d9289b48bf593b65fbbc18b4509f6ccff1a43b3d42081d93b84
+  vlc/0002-contrib-android-nasm-on-apple-silicon.patch sha256 571fcef887d29a3973e111673a9123b78beaab4346096bf4a5a612755ba34ec7
+  libvlcjni/0001-libvlc-drop-gpl-renderer-discoverer.patch sha256 31e46963e08f307a06a3c718113c6a9d1a1a8d513563fbedf2e581ddaeefaec3
+  libvlcjni/0002-buildsystem-lgpl-only-recipe.patch sha256 e9dfc3ba07035dfaea323c8030b50e387d03cbb64af0ab2de114ccf020111f52
+  host/0001-contrib-vpx-nasm-on-apple-silicon.patch sha256 811518600f5d3fbeb1a0c9f94808639e6ab77ec2b5c0acfd55254ef2f529cd62
+configure[arm64-v8a]: ../configure --host=aarch64-linux-android --build=x86_64-unknown-linux --with-contrib=<cache>/src/libvlcjni/buildsystem/../vlc/contrib/aarch64-linux-android --prefix=<cache>/src/libvlcjni/vlc/build-android-aarch64-linux-android/install/ --with-pic --disable-nls --enable-avformat --enable-swscale --enable-avcodec --enable-opus --enable-opensles --enable-matroska --enable-taglib --enable-dvbpsi --disable-vlc --disable-shared --disable-update-check --disable-vlm --disable-dbus --disable-lua --disable-vcd --disable-v4l2 --enable-bluray --disable-linsys --disable-decklink --disable-libva --disable-dv1394 --enable-mod --disable-sid --enable-gme --disable-tremor --disable-mad --enable-mpg123 --disable-dca --disable-sdl-image --disable-zvbi --disable-x264 --disable-x26410b --disable-postproc --disable-dvdread --disable-dvdnav --disable-fluidsynth --enable-fluidlite --disable-jack --disable-pulse --disable-alsa --disable-samplerate --disable-xcb --disable-qt --disable-skins2 --disable-mtp --disable-notify --enable-libass --disable-svg --disable-udev --enable-libxml2 --disable-caca --enable-gles2 --disable-goom --disable-projectm --enable-sout --enable-vorbis --disable-faad --disable-vnc --enable-jpeg --enable-smb2 --enable-live555
+contribs[arm64-v8a]: aom ass bluray cddb dav1d dvbpsi ebml ffmpeg flac fluidlite fontconfig freetype2 fribidi gcrypt gme gmp gnutls gpg-error gsm harfbuzz iconv jpeg lame libarchive libdsm libplacebo librist libtasn1 libxml2 live555 luac matroska microdns modplug mpg123 mysofa nettle nfs ogg openjpeg opus png protobuf shout smb2 soxr spatialaudio speex speexdsp ssh2 taglib theora twolame upnp utfcpp vorbis vpx zlib 
+configure[x86_64]: ../configure --host=x86_64-linux-android --build=x86_64-unknown-linux --with-contrib=<cache>/src/libvlcjni/buildsystem/../vlc/contrib/x86_64-linux-android --prefix=<cache>/src/libvlcjni/vlc/build-android-x86_64-linux-android/install/ --with-pic --disable-nls --enable-avformat --enable-swscale --enable-avcodec --enable-opus --enable-opensles --enable-matroska --enable-taglib --enable-dvbpsi --disable-vlc --disable-shared --disable-update-check --disable-vlm --disable-dbus --disable-lua --disable-vcd --disable-v4l2 --enable-bluray --disable-linsys --disable-decklink --disable-libva --disable-dv1394 --enable-mod --disable-sid --enable-gme --disable-tremor --disable-mad --enable-mpg123 --disable-dca --disable-sdl-image --disable-zvbi --disable-x264 --disable-x26410b --disable-postproc --disable-dvdread --disable-dvdnav --disable-fluidsynth --enable-fluidlite --disable-jack --disable-pulse --disable-alsa --disable-samplerate --disable-xcb --disable-qt --disable-skins2 --disable-mtp --disable-notify --enable-libass --disable-svg --disable-udev --enable-libxml2 --disable-caca --enable-gles2 --disable-goom --disable-projectm --enable-sout --enable-vorbis --disable-faad --disable-vnc --enable-jpeg --enable-smb2 --enable-live555
+contribs[x86_64]: aom ass bluray cddb dav1d dvbpsi ebml ffmpeg flac fluidlite fontconfig freetype2 fribidi gcrypt gme gmp gnutls gpg-error gsm harfbuzz iconv jpeg lame libarchive libdsm libplacebo librist libtasn1 libxml2 live555 luac matroska microdns modplug mpg123 mysofa nettle nfs ogg openjpeg opus png protobuf shout smb2 soxr spatialaudio speex speexdsp ssh2 taglib theora twolame upnp utfcpp vorbis vpx zlib 
+configure[armeabi-v7a]: ../configure --host=arm-linux-androideabi --build=x86_64-unknown-linux --with-contrib=<cache>/src/libvlcjni/buildsystem/../vlc/contrib/arm-linux-androideabi --prefix=<cache>/src/libvlcjni/vlc/build-android-arm-linux-androideabi/install/ --with-pic --disable-nls --enable-avformat --enable-swscale --enable-avcodec --enable-opus --enable-opensles --enable-matroska --enable-taglib --enable-dvbpsi --disable-vlc --disable-shared --disable-update-check --disable-vlm --disable-dbus --disable-lua --disable-vcd --disable-v4l2 --enable-bluray --disable-linsys --disable-decklink --disable-libva --disable-dv1394 --enable-mod --disable-sid --enable-gme --disable-tremor --disable-mad --enable-mpg123 --disable-dca --disable-sdl-image --disable-zvbi --disable-x264 --disable-x26410b --disable-postproc --disable-dvdread --disable-dvdnav --disable-fluidsynth --enable-fluidlite --disable-jack --disable-pulse --disable-alsa --disable-samplerate --disable-xcb --disable-qt --disable-skins2 --disable-mtp --disable-notify --enable-libass --disable-svg --disable-udev --enable-libxml2 --disable-caca --enable-gles2 --disable-goom --disable-projectm --enable-sout --enable-vorbis --disable-faad --disable-vnc --enable-jpeg --enable-smb2 --enable-live555
+contribs[armeabi-v7a]: aom ass bluray cddb dav1d dvbpsi ebml ffmpeg flac fluidlite fontconfig freetype2 fribidi gcrypt gme gmp gnutls gpg-error gsm harfbuzz iconv jpeg lame libarchive libdsm libplacebo librist libtasn1 libxml2 live555 luac matroska microdns modplug mpg123 mysofa nettle nfs ogg openjpeg opus png protobuf shout smb2 soxr spatialaudio speex speexdsp ssh2 taglib theora twolame upnp utfcpp vorbis vpx zlib 
+contrib source tarballs (file, sha256, origin):
+  dav1d-1.5.4.tar.xz 686616b7c69eb88d44459391ab25cac13b6647a3b288835c5784e71c1514a5c5 http://downloads.videolan.org/pub/videolan/dav1d/1.5.4/dav1d-1.5.4.tar.xz
+  ffmpeg-8.1.2.tar.xz 464beb5e7bf0c311e68b45ae2f04e9cc2af88851abb4082231742a74d97b524c http://downloads.videolan.org/pub/contrib/ffmpeg/ffmpeg-8.1.2.tar.xz
+  flac-1.4.2.tar.xz e322d58a1f48d23d9dd38f432672865f6f79e73a6f9cc5a5f57fcaa83eb5a8e4 http://downloads.videolan.org/pub/contrib/flac/flac-1.4.2.tar.xz
+  fluidlite-b0f187b404e393ee0a495b277154d55d7d03cbeb.githash 43b8f6efb889a4a56a5ed0886f29bfe1fc53bb92c4951d6aa49de6b13f276f26 git checkout or VideoLAN contrib mirror (contrib/src/*/rules.mak)
+  fluidlite-b0f187b404e393ee0a495b277154d55d7d03cbeb.tar.xz d503f4239a2c4038966ac99d2d40167ef1aa27c44866240116af363dd9d0ad90 git checkout or VideoLAN contrib mirror (contrib/src/*/rules.mak)
+  fontconfig-2.12.3.tar.gz ffc3cbf6dd9fcd516ee42f48306a715e66698b238933d6fa7cef02ea8b3b818e http://downloads.videolan.org/pub/contrib/fontconfig/fontconfig-2.12.3.tar.gz
+  freetype-2.14.3.tar.xz 36bc4f1cc413335368ee656c42afca65c5a3987e8768cc28cf11ba775e785a5f http://downloads.videolan.org/pub/contrib/freetype2/freetype-2.14.3.tar.xz
+  fribidi-1.0.12.tar.xz 0cd233f97fc8c67bb3ac27ce8440def5d3ffacf516765b91c2cc654498293495 http://downloads.videolan.org/pub/contrib/fribidi/fribidi-1.0.12.tar.xz
+  game-music-emu-0.6.5.tar.gz 8531678502451c2cf04248cda45c8b4645e19fcfb63e6a7ec2549641c47bb392 https://github.com/libgme/game-music-emu/archive/refs/tags/0.6.5.tar.gz
+  gmp-6.3.0.tar.xz a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898 http://downloads.videolan.org/pub/contrib/gmp/gmp-6.3.0.tar.xz
+  gnutls-3.8.13.tar.xz ffed8ec1bf09c2426d4f14aae377de4753b53e537d685e604e99a8b16ca9c97e http://downloads.videolan.org/pub/contrib/gnutls/gnutls-3.8.13.tar.xz
+  harfbuzz-14.2.1.tar.xz a54a5d8e9380a41fbb762ce367bcbf7704792dfca0d93f1bbca86c5a57902e0e http://downloads.videolan.org/pub/contrib/harfbuzz/harfbuzz-14.2.1.tar.xz
+  jpegsrc.v10.tar.gz 8b9eaa13242690ebd03e1728ab1edf97a81a78ed6e83624d493655f31ac95ab5 http://downloads.videolan.org/pub/contrib/jpeg/jpegsrc.v10.tar.gz
+  lame-3.100.tar.gz ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e http://downloads.videolan.org/pub/contrib/lame/lame-3.100.tar.gz
+  libaom-3.15.0.tar.gz ea08c38ecc078bc85bb1b691020e52b06250f1a81fe7ca5b624629225081af96 https://storage.googleapis.com/aom-releases/libaom-3.15.0.tar.gz
+  libarchive-3.8.9.tar.xz 888c934f9d95648ecb9163dc8e23ab80a476ecb81a8f1154704a227b5b676dde https://github.com/libarchive/libarchive/releases/download/v3.8.9/libarchive-3.8.9.tar.xz
+  libass-0.17.5.tar.xz 2dca25c0e0c837ddf00b52011b3f82cac1e4ddd3ad018227806b0c2288864acc http://downloads.videolan.org/pub/contrib/ass/libass-0.17.5.tar.xz
+  libbluray-1.4.1.tar.xz 76b5dc40097f28dca4ebb009c98ed51321b2927453f75cc72cf74acd09b9f449 http://downloads.videolan.org/pub/videolan/libbluray/1.4.1/libbluray-1.4.1.tar.xz
+  libcddb-1.3.2.tar.bz2 35ce0ee1741ea38def304ddfe84a958901413aa829698357f0bee5bb8f0a223b http://downloads.videolan.org/pub/contrib/cddb/libcddb-1.3.2.tar.bz2
+  libdsm-0.4.3.tar.xz d31921bd6f6a23878266b945731f7d57505472ef85d66f944c43b9f8eacc2a8a http://downloads.videolan.org/pub/contrib/libdsm/libdsm-0.4.3.tar.xz
+  libdvbpsi-1.3.3.tar.bz2 02b5998bcf289cdfbd8757bedd5987e681309b0a25b3ffe6cebae599f7a00112 http://downloads.videolan.org/pub/videolan/libdvbpsi/1.3.3/libdvbpsi-1.3.3.tar.bz2
+  libebml-1.4.6.tar.xz d06cf1d5ad89390389eeb1eb7d50f70b55ac7538b19aeac8859eed3f2a9908dc http://downloads.videolan.org/pub/contrib/ebml/libebml-1.4.6.tar.xz
+  libgcrypt-1.12.2.tar.bz2 7ce33c2492221a0436f96a8500215e9f3e3dcb5fd26a757cd415e7a843babd5e http://downloads.videolan.org/pub/contrib/gcrypt/libgcrypt-1.12.2.tar.bz2
+  libgpg-error-1.61.tar.bz2 7a85413f2bc354f4f8aa832b718af122e48965e9e0eb9012ee659c13c6385c93 http://downloads.videolan.org/pub/contrib/gpg-error/libgpg-error-1.61.tar.bz2
+  libgsm_1.0.13.tar.gz 52c518244d428c2e56c543b98c9135f4a76ff780c32455580b793f60a0a092ad http://downloads.videolan.org/pub/contrib/gsm/libgsm_1.0.13.tar.gz
+  libiconv-1.17.tar.gz 8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313 http://downloads.videolan.org/pub/contrib/iconv/libiconv-1.17.tar.gz
+  libmatroska-1.7.2.tar.xz f3e4d406daf7f1399962c43940e4a87de089474d5bcfbf2e6ca516e98bb87cfc http://downloads.videolan.org/pub/contrib/matroska/libmatroska-1.7.2.tar.xz
+  libmodplug-0.8.9.0.tar.gz 457ca5a6c179656d66c01505c0d95fafaead4329b9dbaa0f997d00a3508ad9de http://downloads.videolan.org/pub/contrib/modplug/libmodplug-0.8.9.0.tar.gz
+  libmysofa-1.2.1.tar.gz 94cb02e488de4dc0860c8d23b29d93d290bb0a004d4aa17e1642985bba158ee9 http://downloads.videolan.org/pub/contrib/mysofa/libmysofa-1.2.1.tar.gz
+  libnfs-6.0.2.tar.gz 4e5459cc3e0242447879004e9ad28286d4d27daa42cbdcde423248fad911e747 http://downloads.videolan.org/pub/contrib/nfs/libnfs-6.0.2.tar.gz
+  libogg-1.3.6.tar.xz 5c8253428e181840cd20d41f3ca16557a9cc04bad4a3d04cce84808677fa1061 http://downloads.videolan.org/pub/contrib/ogg/libogg-1.3.6.tar.xz
+  libplacebo-0.2.1.tar.gz d5d920a1745e4209287d32e8b96a85127b61b843304813980e11104cd9f15e82 http://downloads.videolan.org/pub/contrib/libplacebo/libplacebo-0.2.1.tar.gz
+  libpng-1.6.58.tar.xz 28eb403f51f0f7405249132cecfe82ea5c0ef97f1b32c5a65828814ae0d34775 http://downloads.videolan.org/pub/contrib/png/libpng-1.6.58.tar.xz
+  librist-v0.2.20.tar.gz 9e40eeb87f014790531ad41326cc271b930a65962e4b15231b301fc59b29fe31 https://code.videolan.org/rist/librist/-/archive/v0.2.20/librist-v0.2.20.tar.gz
+  libshout-2.4.6.tar.gz 39cbd4f0efdfddc9755d88217e47f8f2d7108fa767f9d58a2ba26a16d8f7c910 http://downloads.videolan.org/pub/contrib/shout/libshout-2.4.6.tar.gz
+  libsmb2-6.1.tar.gz cee0a62457a46b1a4d48b9b0094cf53f489e3ff5028d1344c188156aeb1c7239 http://downloads.videolan.org/pub/contrib/smb2/libsmb2-6.1.tar.gz
+  libssh2-1.11.1.tar.xz 9954cb54c4f548198a7cbebad248bdc87dd64bd26185708a294b2b50771e3769 http://downloads.videolan.org/pub/contrib/ssh2/libssh2-1.11.1.tar.xz
+  libtasn1-4.21.0.tar.gz 1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87 http://downloads.videolan.org/pub/contrib/libtasn1/libtasn1-4.21.0.tar.gz
+  libtheora-1.1.1.tar.xz f36da409947aa2b3dcc6af0a8c2e3144bc19db2ed547d64e9171c59c66561c61 http://downloads.videolan.org/pub/contrib/theora/libtheora-1.1.1.tar.xz
+  libvorbis-1.3.7.tar.xz b33cc4934322bcbf6efcbacf49e3ca01aadbea4114ec9589d1b1e9d20f72954b http://downloads.videolan.org/pub/contrib/vorbis/libvorbis-1.3.7.tar.xz
+  libvpx-1.16.0.tar.gz 7a479a3c66b9f5d5542a4c6a1b7d3768a983b1e5c14c60a9396edc9b649e015c http://downloads.videolan.org/pub/contrib/vpx/libvpx-1.16.0.tar.gz
+  libxml2-2.15.3.tar.xz 78262a6e7ac170d6528ebfe2efccdf220191a5af6a6cd61ea4a9a9a5042c7a07 http://downloads.videolan.org/pub/contrib/libxml2/libxml2-2.15.3.tar.xz
+  live.2026.06.24.tar.gz b22182db20fe554be886f74c453f6b900e471de9585a401b0b60228aebc27ef7 http://downloads.videolan.org/pub/contrib/live555/live.2026.06.24.tar.gz
+  lua-5.1.5.tar.gz 2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333 http://downloads.videolan.org/pub/contrib/lua/lua-5.1.5.tar.gz
+  microdns-0.2.0.tar.xz 2da28e7dda4861d76f797f92ac3e6c3e048333b95f9e4fc3a6548ad8afd8c446 https://github.com/videolabs/libmicrodns/releases/download/0.2.0/microdns-0.2.0.tar.xz
+  mpg123-1.33.6.tar.bz2 929a7c18ba662b8927aed4de229ad9ae8ab2b4806dd0f30b90113eb1b4e2195a http://downloads.videolan.org/pub/contrib/mpg123/mpg123-1.33.6.tar.bz2
+  nettle-3.10.2.tar.gz fe9ff51cb1f2abb5e65a6b8c10a92da0ab5ab6eaf26e7fc2b675c45f1fb519b5 http://downloads.videolan.org/pub/contrib/nettle/nettle-3.10.2.tar.gz
+  openjpeg-2.5.4.tar.gz a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a http://downloads.videolan.org/pub/contrib/openjpeg/openjpeg-2.5.4.tar.gz
+  opus-1.6.1.tar.gz 6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1 http://downloads.videolan.org/pub/contrib/opus/opus-1.6.1.tar.gz
+  protobuf-3.4.1-cpp.tar.gz 2bb34b4a8211a30d12ef29fd8660995023d119c99fbab2e5fe46f17528c9cc78 http://downloads.videolan.org/pub/contrib/protobuf/protobuf-3.4.1-cpp.tar.gz
+  pupnp-release-1.14.31.tar.gz ce1dd3da7268ad61a56041af0ee80a3d067e7fbd197e2a387ae53942f70068bd https://github.com/pupnp/pupnp/archive/refs/tags/release-1.14.31.tar.gz
+  soxr-0.1.3-Source.tar.xz b111c15fdc8c029989330ff559184198c161100a59312f5dc19ddeb9b5a15889 http://downloads.videolan.org/pub/contrib/soxr/soxr-0.1.3-Source.tar.xz
+  spatialaudio-0.3.0.tar.bz2 284c1dbd8efd46c03be84ac7070bc87cae81b7125352b143a70be3e2b96988e3 http://downloads.videolan.org/pub/contrib/spatialaudio/spatialaudio-0.3.0.tar.bz2
+  speex-1.2.1.tar.gz 4b44d4f2b38a370a2d98a78329fefc56a0cf93d1c1be70029217baae6628feea http://downloads.videolan.org/pub/contrib/speex/speex-1.2.1.tar.gz
+  speexdsp-1.2.1.tar.gz 8c777343e4a6399569c72abc38a95b24db56882c83dbdb6c6424a5f4aeb54d3d http://downloads.videolan.org/pub/contrib/speexdsp/speexdsp-1.2.1.tar.gz
+  taglib-1.13.1.tar.gz c8da2b10f1bfec2cd7dbfcd33f4a2338db0765d851a50583d410bacf055cfd0b http://downloads.videolan.org/pub/contrib/taglib/taglib-1.13.1.tar.gz
+  twolame-0.4.0.tar.gz cc35424f6019a88c6f52570b63e1baf50f62963a3eac52a03a800bb070d7c87d http://downloads.videolan.org/pub/contrib/twolame/twolame-0.4.0.tar.gz
+  utfcpp-3.2.5.tar.gz 14fd1b3c466814cb4c40771b7f207b61d2c7a0aa6a5e620ca05c00df27f25afd http://downloads.videolan.org/pub/contrib/utfcpp/utfcpp-3.2.5.tar.gz
+  zlib-1.3.2.tar.xz d7a0654783a4da529d1bb793b7ad9c3318020af77667bcae35f95d0e42a792f3 http://downloads.videolan.org/pub/contrib/zlib/zlib-1.3.2.tar.xz
